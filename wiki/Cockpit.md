@@ -12,7 +12,7 @@ Reiter:
 | Befehle | Kreis, Warteschleife, Überflug, Spirale, Suchmuster, Anflug, Spur zurück, Umkehr |
 | Route | Wegpunkte planen, speichern, fliegen |
 | Funk | Claude-Chat (optional) und Verlauf der Anträge |
-| Flugagent | Lage, Vorausschau, Gespräch, Warntöne |
+| Flugagent | wer fliegt, Aufgabe, Heimweg, Fragen |
 | Soar | Thermiksuche, Suchgebiet, Thermik-Wetter |
 | Verkehr | ADS-B und FLARM mit Warnstufen |
 | Follow | dem Handy hinterherfliegen |
