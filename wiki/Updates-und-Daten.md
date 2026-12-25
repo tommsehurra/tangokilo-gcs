@@ -20,10 +20,11 @@ Das Programm schickt von sich aus keine Fehlerberichte. Nur wenn du unter **Eins
 | `%LOCALAPPDATA%\Programs\tangokilo-gcs` | das Programm, wird bei Updates ersetzt |
 | `%APPDATA%\tangokilo-gcs\einstellungen` | deine Einstellungen |
 | `%APPDATA%\tangokilo-gcs\daten` | Flüge, Routen, Karten, Gelerntes |
-| `%APPDATA%\tangokilo-gcs\geheim` | Anmeldungen und Schlüssel, nicht weitergeben |
+| `%APPDATA%\tangokilo-gcs\geheim` | Anmeldungen und Schlüssel, verschlüsselt |
 | `%APPDATA%\tangokilo-gcs\daten\sicherung-…` | was eine [Übernahme](Aus-tangokilo-uebernehmen.md) ersetzt hat |
 | `%APPDATA%\tangokilo-gcs\logs` | Protokolle |
 | `%APPDATA%\tangokilo-gcs\stimmen`, `tools`, `pakete` | Nachgeladenes für den Flugagenten |
 
 Updates fassen den Datenordner nicht an. Für eine Sicherung kopierst du `%APPDATA%\tangokilo-gcs`, während das Programm
-beendet ist.
+beendet ist. Auf einem anderen Laptop meldest du dich bei Twitch und Spotify neu an: Windows verschlüsselt die
+Zugangsdaten so, dass nur dein Konto auf dem alten Laptop sie öffnen kann.

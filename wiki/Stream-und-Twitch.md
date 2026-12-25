@@ -27,6 +27,12 @@ Die Telemetrie-Leiste sitzt oben links in der Quelle. Anpassen über die Adresse
 
 Der Pfeil bei „Home“ zeigt vom Flugzeug aus nach Hause, oben heißt geradeaus.
 
+## OBS auf einem anderen Rechner
+
+Einstellungen → OBS → **OBS läuft auf einem anderen Rechner** einschalten und das Programm neu starten. In OBS statt
+`127.0.0.1` die Adresse des Laptops nehmen. Das gilt für die Telemetrie, die übrigen Quellen gibt es nur auf dem Laptop
+selbst.
+
 ## Bild und Daten gleich verzögern
 
 Das FPV-Bild kommt später an als die Telemetrie. Im Reiter Twitch unter Live-Delay stellst du die Verzögerung ein. Mit
@@ -39,7 +45,7 @@ Einrichtung → Twitch → **Mit Twitch verbinden**. Den angezeigten Code auf `t
 | Befehl | Antwort |
 |---|---|
 | `!help` | alle Befehle |
-| `!download` | Link zur Downloadseite des Programms (ab 0.4.5), in der Befehlstafel abschaltbar |
+| `!download` | Link zur Downloadseite des Programms, in der Befehlstafel abschaltbar |
 | `!stats`, `!speed`, `!hoehe`, `!dist`, `!akku` | Flugdaten |
 | `!aufgabe`, `!plan`, `!wahl <n>` | Aufgaben des Flugagenten, Abstimmung |
 | `!einsteigen`, `!aussteigen` | Watchtime sammeln, Rangliste unter `/leaderboard` |
