@@ -25,15 +25,17 @@ Symbol im Infobereich neben der Uhr, dann **Beenden**. Ist das Flugzeug in der L
 
 ## Ohne Hardware ausprobieren
 
-`Windows-Taste + R`, dann:
+Beim ersten Start auf **Ausprobieren** klicken. Später: Einstellungen → Werkzeuge → **Simulator**. Statt deiner Funke
+liefert dann ein Simulator die Daten, auch ein erfundenes zweites Flugzeug.
 
-```
-"%LOCALAPPDATA%\Programs\tangokilo-gcs\tangokilo-gcs.exe" --sim
-```
+- Oben steht die ganze Zeit eine schwarze Leiste mit **Simulator beenden**.
+- Der Watchdog meldet den Simulator als Alarm. Das ist Absicht: So fliegt niemand aus Versehen mit erfundenen Werten.
+- Der Simulator hat eigene Daten und eigene Einstellungen. Dein Logbuch bleibt sauber, und was du dort unter „Flug und
+  Grenzen“ änderst, gilt nur im Simulator.
+- Stream, Twitch und Handy-App sind solange getrennt. Das OBS-Overlay zeigt erfundene Werte.
+- Ist dein Flugzeug scharf oder in der Luft, startet der Simulator nicht.
 
-Statt der Funke liefert ein Simulator die Daten, auch ein erfundenes zweites Flugzeug. tangokilo-gcs muss dafür vorher
-ganz beendet sein. Der Watchdog meldet den Simulator als Alarm, das ist Absicht: So fliegt niemand aus Versehen mit
-erfundenen Werten. Der Simulator ersetzt keinen Testflug.
+Der Simulator ersetzt keinen Testflug.
 
 ## Deinstallieren
 

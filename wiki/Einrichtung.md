@@ -1,8 +1,11 @@
 # Einrichtung
 
-Die Einrichtung erscheint beim ersten Start. Später findest du sie auf der Flugtag-Seite unter **Einstellungen**.
-Links stehen alle Schritte nach Gruppen, das Quadrat davor zeigt, was fertig ist. Die **Übersicht** fasst den Stand
-zusammen. Jeder Schritt lässt sich überspringen und wiederholen.
+Beim ersten Start wählst du zwischen **Einrichten** und [Ausprobieren](Installation.md#ohne-hardware-ausprobieren). Die
+Einrichtung fragt zuerst **Was hast du vor?** und zeigt danach nur die Schritte, die du dafür brauchst. Jeder Schritt
+lässt sich überspringen.
+
+Später findest du alle Schritte auf der Flugtag-Seite unter **Einstellungen**. Das Quadrat davor zeigt, was fertig ist,
+die **Übersicht** fasst den Stand zusammen.
 
 Lieber zusehen? Das [Tutorial](https://github.com/tommsehurra/tangokilo-gcs#tutorial) zeigt Installation und Einrichtung in den ersten zwei Minuten.
 
@@ -14,20 +17,19 @@ Benutzt du schon ein tangokilo aus einem Ordner, übernimm zuerst die Daten:
 | Schritt | Was du brauchst |
 |---|---|
 | Willkommen | deinen Namen für Meldungen, Haftungshinweis bestätigen |
-| Module | auswählen, was laufen soll |
+| Was hast du vor? | Streamen, fliegen lassen, Handy: nur anschalten, was du nutzt. Später heißt der Schritt **Module** |
 | Funke | Funke per USB anschließen |
 | Flugzeug | Akku (Zellen, Kapazität), Reisefahrt, geschätzter Verbrauch |
-| Watchdog | Notaus und Absturzalarm, beides ist an |
 
-Mit diesen Schritten sind Cockpit, Planung und Watchdog benutzbar.
+Mit diesen Schritten sind Cockpit, Planung und Watchdog benutzbar. Notaus und Absturzalarm sind ab Werk an.
 
 ## Funke verbinden
 
 1. Funke mit dem USB-Kabel an den Laptop anschließen.
 2. Auf dem Bildschirm der Funke **USB Serial (VCP)** wählen, je nach Version heißt der Eintrag **Telemetry Mirror**.
-3. In der Einrichtung **Ports durchsuchen** drücken und den gefundenen Port nehmen.
+3. Die Einrichtung sucht die Funke von selbst und trägt den Anschluss ein. Sonst **Funke suchen** drücken.
 
-Ist das Flugzeug aus, kommen nur wenige Daten an. „Nur Funke erkannt“ reicht für diesen Schritt. Kommt später zu wenig
+Ist das Flugzeug aus, kommen nur wenige Daten an. Das reicht für diesen Schritt. Kommt später zu wenig
 Telemetrie, hilft ein engeres ELRS-Telemetrieverhältnis, zum Beispiel 1:8.
 
 ## Weitere Schritte
@@ -35,8 +37,9 @@ Telemetrie, hilft ein engeres ELRS-Telemetrieverhältnis, zum Beispiel 1:8.
 | Schritt | Inhalt |
 |---|---|
 | Weitere Bodenstation | Telemetrie zusätzlich an ein anderes Programm im Netz senden |
-| OBS, Twitch, Spotify, Stimme | [Stream und Twitch](Stream-und-Twitch.md) |
+| OBS, Twitch, Spotify | [Stream und Twitch](Stream-und-Twitch.md) |
 | Claude / KI | optionaler Chat im Cockpit mit eigenem Schlüssel. Alles andere arbeitet ohne |
+| Watchdog | Notaus und Absturzalarm |
 | Handy-App | [Handy-App](Handy-App.md) |
 | tk-pilot Feldstation | Verkehr, Wetter und Geländehöhen an oder aus |
 | Flugagent | Stimme und Sprachmodell laden, siehe [Flugagent](Flugagent.md) |

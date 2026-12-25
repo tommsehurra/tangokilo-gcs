@@ -42,5 +42,9 @@ Konsole.
 
 ## Fehler melden
 
-Unter [Issues](https://github.com/tommsehurra/tangokilo-gcs/issues), mit Version, Beschreibung und passendem Ausschnitt
-aus der Konsole. Schau den Ausschnitt vorher durch und schick keine Zugangsdaten mit.
+Im Programm unter **Einstellungen** → Fehler melden. Schreib, was passiert ist, und drück **Senden**. Auf Wunsch gehen
+technische Angaben und Fehlerzeilen aus der Konsole mit. Was genau mitgeht, siehst du vorher. Positionen, Schlüssel und
+Adressen nimmt das Programm heraus.
+
+Mit GitHub-Konto geht es auch unter [Issues](https://github.com/tommsehurra/tangokilo-gcs/issues). Dort ist alles
+öffentlich, also keine Zugangsdaten und keine Orte mitschicken.

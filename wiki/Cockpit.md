@@ -45,6 +45,12 @@ heißt immer: kreisen.
 TKSoar steigt mit Motor, gleitet ohne Motor durch das Suchgebiet und kreist, wenn es Aufwind findet. Dafür muss INAV
 SOARING eingerichtet sein. Vorher unbedingt den Test unter [Sicherheit](Sicherheit.md) machen.
 
+## Thermikkarte
+
+Die Thermikkarte färbt ein, wo Thermik wahrscheinlich entsteht, gerechnet aus Landnutzung, Gelände und Sonne. Beim Start
+ist sie aus. Der Knopf **Thermikkarte** auf der Karte schaltet sie ein und aus. Soll sie immer gleich da sein:
+**Einstellungen → Karte**.
+
 ## Eigene Quellen für Verkehr
 
 Unter **Einstellungen → Verkehr** kommen zu ADS-B und FLARM bis zu 8 eigene Quellen dazu. Jedes Flugzeug erscheint

@@ -8,6 +8,11 @@ Flugagent fliegt, ist das gesperrt.
 
 Jedes Update ist signiert. Passt die Signatur nicht, wird es verworfen.
 
+## Fehlerberichte
+
+Das Programm schickt von sich aus keine Fehlerberichte. Nur wenn du unter **Einstellungen** → Fehler melden auf
+**Senden** drückst, geht der angezeigte Inhalt an den Entwickler. Dort wird er nach spätestens 90 Tagen gelöscht.
+
 ## Wo was liegt
 
 | Ordner | Inhalt |

@@ -1,6 +1,6 @@
 # Stream und Twitch
 
-Beides ist optional und wird in der Einrichtung unter Module eingeschaltet.
+Beides ist optional: beim Einrichten **Streamen** wählen, später Einstellungen → **Module**.
 
 ## Overlay in OBS
 
@@ -13,6 +13,19 @@ In OBS eine Quelle **Browser** anlegen, 1920 × 1080:
 | Einblendungen aus Twitch | `http://127.0.0.1:8750/overlay` |
 | Start-Einblendung beim Scharfschalten | `http://127.0.0.1:8750/start` |
 | Spotify | `http://127.0.0.1:8750/player` |
+
+Die Telemetrie-Leiste sitzt oben links in der Quelle. Anpassen über die Adresse, zum Beispiel
+`http://127.0.0.1:8600/?scale=1.5&cells=6`:
+
+| Zusatz | Wirkung |
+|---|---|
+| `scale=1.5` | Größe |
+| `layout=column` | senkrecht statt waagerecht |
+| `cells=6` | Zellenzahl fest, statt aus der Spannung geschätzt |
+| `units=imperial` | mph, Fuß, Meilen |
+| `lang=en` | englische Beschriftung |
+
+Der Pfeil bei „Home“ zeigt vom Flugzeug aus nach Hause, oben heißt geradeaus.
 
 ## Bild und Daten gleich verzögern
 
@@ -28,12 +41,8 @@ Einrichtung → Twitch → **Mit Twitch verbinden**. Den angezeigten Code auf `t
 | `!help` | alle Befehle |
 | `!stats`, `!speed`, `!hoehe`, `!dist`, `!akku` | Flugdaten |
 | `!aufgabe`, `!plan`, `!wahl <n>` | Aufgaben des Flugagenten, Abstimmung |
-| `!drop` | Fallschirm-Spiel |
+| `!einsteigen`, `!aussteigen` | Watchtime sammeln, Rangliste unter `/leaderboard` |
 | `!song`, `!request <Link>` | Spotify |
 | `!cam links/rechts/hoch/runter` | Kamera, nur wenn du es erlaubst |
 
 Umfragen und Vorhersagen erlaubt Twitch erst ab dem Affiliate-Status.
-
-## Stimme im Stream
-
-Einrichtung → Stimme: Piper läuft offline, ElevenLabs braucht einen eigenen Schlüssel.

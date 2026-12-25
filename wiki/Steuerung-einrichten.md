@@ -25,8 +25,10 @@ abgestürzt ist.
 | GPIO17 | RX |
 | GND | GND |
 
+GPIO17 heißt auf manchen Boards 17, G17, IO17 oder TX2.
+
 **Kein 5 V von der Funke anschließen.** Der ESP32 bekommt seinen Strom über USB vom Laptop. In der Einrichtung unter
-**Steuerung: ESP32** suchen, **Firmware aufspielen**, dann **Prüfen**.
+**ESP32** suchen, **Firmware aufspielen**, dann **Prüfen**.
 
 ## 2. INAV
 
@@ -55,10 +57,10 @@ Den Kanal zum Scharfschalten nie anfassen.
 
 Unter **Steuerung einschalten** die Freigabestufe wählen:
 
-| Stufe | Erlaubt |
+| Was darf der Flugagent? | Stufe |
 |---|---|
-| k0 | nur sehen und rechnen |
-| k1 | Kurs, Höhe und Tempo korrigieren |
-| k2 | zusätzlich Modi, Routen, Manöver, Follow |
+| nur zuschauen und rechnen | k0 |
+| Kurs, Höhe und Tempo korrigieren | k1 |
+| auch Routen, Modi, Manöver und Follow | k2 |
 
 Ab Werk gelten 500 m Umkreis und 120 m Höhe. Weiter geht es mit dem [Flugtest](Flugtest.md).
