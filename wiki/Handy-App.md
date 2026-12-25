@@ -29,6 +29,7 @@ Neue Versionen holt sich die App danach selbst vom Laptop.
 | Flugagent | fragen und Antworten hören, Warntöne |
 | Route | Wegpunkte setzen und durchrechnen lassen |
 | Finden | letzter bekannter Ort, Entfernung, Richtungspfeil |
+| Twitch | Stream-Einstellungen, Drop-Game, Umfragen, Musik |
 | Status | Watchdog, NOTAUS, Programme neu starten |
 
 **Finden** funktioniert auch ohne Verbindung zum Laptop.
