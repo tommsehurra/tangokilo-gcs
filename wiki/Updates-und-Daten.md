@@ -8,6 +8,9 @@ Flugagent fliegt, ist das gesperrt.
 
 Jedes Update ist signiert. Passt die Signatur nicht, wird es verworfen.
 
+Was sich geändert hat, steht bei jedem [Release](https://github.com/tommsehurra/tangokilo-gcs/releases) in der Datei
+`CHANGELOG.md`: für tangokilo-gcs und für jedes Programm, das darin steckt.
+
 ## Fehlerberichte
 
 Das Programm schickt von sich aus keine Fehlerberichte. Nur wenn du unter **Einstellungen** → Fehler melden auf
