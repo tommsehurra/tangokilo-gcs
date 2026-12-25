@@ -16,6 +16,7 @@ Jedes Update ist signiert. Passt die Signatur nicht, wird es verworfen.
 | `%APPDATA%\tangokilo-gcs\einstellungen` | deine Einstellungen |
 | `%APPDATA%\tangokilo-gcs\daten` | Flüge, Routen, Karten, Gelerntes |
 | `%APPDATA%\tangokilo-gcs\geheim` | Anmeldungen und Schlüssel, nicht weitergeben |
+| `%APPDATA%\tangokilo-gcs\daten\sicherung-…` | was eine [Übernahme](Aus-tangokilo-uebernehmen.md) ersetzt hat |
 | `%APPDATA%\tangokilo-gcs\logs` | Protokolle |
 | `%APPDATA%\tangokilo-gcs\stimmen`, `tools`, `pakete` | Nachgeladenes für den Flugagenten |
 

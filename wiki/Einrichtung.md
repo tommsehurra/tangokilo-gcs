@@ -1,7 +1,11 @@
 # Einrichtung
 
 Die Einrichtung erscheint beim ersten Start. Später findest du sie auf der Flugtag-Seite im Reiter **tangokilo-gcs**.
-Jeder Schritt lässt sich überspringen und wiederholen.
+Links stehen alle Schritte nach Gruppen, das Quadrat davor zeigt, was fertig ist. Die **Übersicht** fasst den Stand
+zusammen. Jeder Schritt lässt sich überspringen und wiederholen.
+
+Benutzt du schon ein tangokilo aus einem Ordner, übernimm zuerst die Daten:
+[Aus tangokilo übernehmen](Aus-tangokilo-uebernehmen.md).
 
 ## Die wichtigsten Schritte
 
