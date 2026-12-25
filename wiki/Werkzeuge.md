@@ -1,6 +1,6 @@
 # Werkzeuge
 
-Zu finden im Reiter **tangokilo-gcs** unter Werkzeuge.
+Zu finden unter **Einstellungen** → Werkzeuge.
 
 ## Map Downloader
 

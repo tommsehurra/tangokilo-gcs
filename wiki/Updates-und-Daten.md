@@ -3,7 +3,7 @@
 ## Updates
 
 Das Programm sucht nach dem Start und alle sechs Stunden nach einer neuen Version und meldet sie. Installiert wird erst,
-wenn du es willst: Reiter **tangokilo-gcs** → Update → **Aktualisieren**. Solange das Flugzeug scharf ist oder der
+wenn du es willst: **Einstellungen** → Update → **Aktualisieren**. Solange das Flugzeug scharf ist oder der
 Flugagent fliegt, ist das gesperrt.
 
 Jedes Update ist signiert. Passt die Signatur nicht, wird es verworfen.

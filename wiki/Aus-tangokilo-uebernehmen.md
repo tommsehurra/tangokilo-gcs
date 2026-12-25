@@ -6,7 +6,7 @@ Einstellungen, du richtest nichts neu ein. Der alte Ordner wird nur gelesen und 
 ## So geht es
 
 1. Das alte tangokilo beenden (Taste **B** in seinem Fenster).
-2. tangokilo-gcs öffnen, Reiter **tangokilo-gcs** → **Aus tangokilo übernehmen**.
+2. tangokilo-gcs öffnen, **Einstellungen** → **Aus tangokilo übernehmen**.
 3. Ordner prüfen oder eintragen, **Suchen** drücken.
 4. Auswählen, was mitkommen soll, dann übernehmen. Die Programmteile halten kurz an und starten danach neu.
 

@@ -13,7 +13,7 @@ Auch wenn du selbst fliegst, schaut der Flugagent mit:
 
 ## Stimme und Verstehen laden
 
-Reiter **tangokilo-gcs** → Einrichtung → **Flugagent**:
+**Einstellungen** → Einrichtung → **Flugagent**:
 
 | Auswahl | Größe etwa | Wirkung |
 |---|---|---|
@@ -49,3 +49,15 @@ Schalter unten steht. Dann fliegt er Routen, Befehle, geplante Aufgaben oder fol
 
 Scharf schalten, am Boden einen Motor starten, landen, ohne Stabilisierung fliegen (MANUAL oder ACRO), Grenzen ändern.
 Das Sprachmodell formuliert nur Antworten. Es hat keinen Weg zu den Steuerbefehlen.
+
+## Sprachmodell und Arbeitsspeicher
+
+Das Sprachmodell braucht etwa 3,5 GB freien Arbeitsspeicher. Unter **Einstellungen → Sprachmodell** wählst du:
+
+| Wahl | Wirkung |
+|---|---|
+| bei Bedarf | lädt bei der ersten Frage, die es braucht. Die Antwort kommt dann von selbst nach. Nach 10 Minuten Ruhe wird der Speicher wieder frei |
+| immer | lädt nach dem Start |
+| nie | der Flugagent antwortet nur aus seinen festen Antworten und der Hilfe |
+
+Im Flug wird nie geladen.

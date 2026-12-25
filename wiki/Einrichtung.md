@@ -1,6 +1,6 @@
 # Einrichtung
 
-Die Einrichtung erscheint beim ersten Start. Später findest du sie auf der Flugtag-Seite im Reiter **tangokilo-gcs**.
+Die Einrichtung erscheint beim ersten Start. Später findest du sie auf der Flugtag-Seite unter **Einstellungen**.
 Links stehen alle Schritte nach Gruppen, das Quadrat davor zeigt, was fertig ist. Die **Übersicht** fasst den Stand
 zusammen. Jeder Schritt lässt sich überspringen und wiederholen.
 

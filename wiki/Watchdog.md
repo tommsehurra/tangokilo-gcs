@@ -20,7 +20,21 @@ Flugzeug scharf, fasst er Relay und Cockpit nur an, wenn sie wirklich tot sind.
 ## Meldungen
 
 Unter jeder Meldung steht die Ursache und was hilft. Gelbe Warnungen lassen sich ausblenden, Alarme nicht. Welche
-Meldungen aufs Handy gehen, stellst du über das Zahnrad ein.
+Meldungen aufs Handy gehen, stellst du unter **Einstellungen → Meldungen ans Handy** ein.
+
+## Trainer-Signal
+
+Der ESP32 schaltet seinen Ausgang ab, wenn das Programm länger als eine Sekunde nichts schickt, etwa weil der Laptop
+überlastet ist. Du fliegst dann mit der Funke, der Flugagent kann nicht übernehmen.
+
+| Lage | Was passiert |
+|---|---|
+| am Boden, unscharf | der Ausgang geht nach wenigen Sekunden von selbst wieder an, der Watchdog meldet es |
+| scharf oder in der Luft | nichts geht von selbst an. Alarm, Ansage und ein rotes Feld im Cockpit |
+| viertes Mal in 10 Minuten | der Ausgang bleibt zu, die Meldung nennt den Grund. Danach **Ausgabe neu verriegeln** |
+| nach einem NOTAUS | bleibt aus, bis du ihn quittierst |
+
+„Unscharf“ muss die Telemetrie sagen. Ohne Telemetrie gibst du den Ausgang von Hand frei.
 
 ## Absturzalarm
 

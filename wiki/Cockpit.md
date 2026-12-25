@@ -44,3 +44,21 @@ heißt immer: kreisen.
 
 TKSoar steigt mit Motor, gleitet ohne Motor durch das Suchgebiet und kreist, wenn es Aufwind findet. Dafür muss INAV
 SOARING eingerichtet sein. Vorher unbedingt den Test unter [Sicherheit](Sicherheit.md) machen.
+
+## Eigene Quellen für Verkehr
+
+Unter **Einstellungen → Verkehr** kommen zu ADS-B und FLARM bis zu 8 eigene Quellen dazu. Jedes Flugzeug erscheint
+einmal, mit der frischesten Position aus allen Quellen.
+
+1. Vorlage wählen oder Name und Adresse eintragen.
+2. **Testen**. Dort steht, wie viele Flugzeuge die Adresse liefert.
+3. **Hinzufügen**. Die Quelle gilt sofort und lässt sich jederzeit abschalten.
+
+| Quelle | Adresse |
+|---|---|
+| eigener Empfänger (readsb, tar1090, dump1090-fa) | endet meist auf `/data/aircraft.json` |
+| Dienst im Format von ADSBexchange | liefert `ac` |
+| OpenSky | liefert `states` |
+
+Platzhalter wie `{lat}` und `{lon}` ersetzt das Programm durch deine auf etwa 1 km gerundete Position. Ohne Platzhalter
+erfährt die Quelle deine Position nicht.

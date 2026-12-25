@@ -9,17 +9,31 @@ Das Programmfenster zeigt die Flugtag-Seite. Alles liegt in Reitern:
 | Twitch | Dashboard des [Twitch-Agenten](Stream-und-Twitch.md) |
 | Konsole | Ausgaben aller Programmteile |
 | Planung | [Flugtage und Aufgaben](Planung.md) |
-| Einstellungen | Grenzen, Modi und Werte des Flugzeugs |
 | Agenten | Kennzahlen zu Flugagent und Watchdog |
-| tangokilo-gcs | [Einrichtung](Einrichtung.md), [Werkzeuge](Werkzeuge.md), [Updates](Updates-und-Daten.md) |
 
 Der Punkt neben dem Namen zeigt, ob der Teil läuft.
 
 ## Obere Leiste
 
 - **Watchdog-Status:** ein Satz, ob alles in Ordnung ist.
-- **Zahnrad:** alles, was nicht fliegt. Stimme, Lautstärke, Warntöne und welche Meldungen aufs Handy gehen.
+- **Einstellungen:** ein Menü für alles, siehe unten.
 - **NOTAUS:** zweimal klicken. Schaltet nur die Steuerung durch das Programm ab, siehe [Watchdog](Watchdog.md).
+
+## Einstellungen
+
+Der Knopf **Einstellungen** neben NOTAUS öffnet ein Menü mit Suchfeld:
+
+| Bereich | Inhalt |
+|---|---|
+| Stimme, Warntöne, Sprachmodell | wie der [Flugagent](Flugagent.md) spricht, was klingt, wann das Sprachmodell lädt |
+| Verkehr | eingebaute und [eigene Quellen](Cockpit.md#eigene-quellen-für-verkehr) |
+| Meldungen ans Handy | was die [App](Handy-App.md) meldet |
+| Flug und Grenzen, Watchdog | alle Werte von tk-pilot und Watchdog, gelten nach dem nächsten Start |
+| Einrichtung | jeder Schritt der [Einrichtung](Einrichtung.md), dazu [Werkzeuge](Werkzeuge.md) und [Update](Updates-und-Daten.md) |
+
+![Einstellungsmenü, Bereich Verkehr](img/einstellungen.png)
+
+Cockpit und NOTAUS laufen weiter, während das Menü offen ist.
 
 ## Tasten
 
