@@ -1,0 +1,64 @@
+# Steuerung einrichten
+
+Nur nötig, wenn der Flugagent fliegen soll. Für Karte, Warnungen, Stream und Handy reicht die Telemetrie.
+
+> **Propeller ab.** Alles auf dieser Seite passiert am Boden, mit unscharfem Flugzeug und zuerst an einer Kopie des
+> Modells in der Funke.
+
+## Wie es funktioniert
+
+```mermaid
+flowchart LR
+    P["tangokilo-gcs"] -- "USB" --> E["ESP32"] -- "SBUS" --> T["Trainer-Eingang der Funke"]
+    T --> Q{"Signal gültig und Schalter unten?"}
+    Q -- "nein" --> H["du fliegst"]
+    Q -- "ja" --> M["Flugagent fliegt"]
+```
+
+Die Entscheidung trifft die Funke. Legst du den Schalter zurück, gehört das Flugzeug sofort dir, auch wenn der Laptop
+abgestürzt ist.
+
+## 1. ESP32
+
+| ESP32-DevKitC | AUX-Port der Funke |
+|---|---|
+| GPIO17 | RX |
+| GND | GND |
+
+**Kein 5 V von der Funke anschließen.** Der ESP32 bekommt seinen Strom über USB vom Laptop. In der Einrichtung unter
+**Steuerung: ESP32** suchen, **Firmware aufspielen**, dann **Prüfen**.
+
+## 2. INAV
+
+Im INAV Configurator unter CLI `diff all` eingeben und die Ausgabe in der Einrichtung einfügen. Daraus liest das Programm
+Modus-Schalter und einige Navigationswerte und sagt, wenn etwas nicht zusammenpasst.
+
+In INAV muss außerdem stehen:
+
+- Failsafe-Prozedur **RTH**, am Boden getestet (Funke aus)
+- Modi ANGLE, NAV CRUISE, NAV LOITER und NAV RTH auf Schaltern
+
+## 3. EdgeTX
+
+Die Einrichtung erzeugt eine Anleitung für deine Kanalbelegung. Im Kern:
+
+1. SYS → Hardware: AUX-Port auf **SBUS Trainer**.
+2. Modell → Setup: Trainer-Modus **Master/Serial**.
+3. Logikschalter **L01**: `a>x`, `TR8`, `90`, UND-Schalter = dein Schalter unten.
+4. Je Kanal eine neue Mischerzeile ganz unten: Quelle `TR…`, Gewicht 100, Multiplex **Ersetzen**, Schalter L01.
+   Bei umgedrehten Ausgängen Gewicht −100.
+5. `tkping.lua` über die Einrichtung auf die SD-Karte kopieren und als Sonderfunktion auf L01 legen.
+
+Den Kanal zum Scharfschalten nie anfassen.
+
+## 4. Einschalten
+
+Unter **Steuerung einschalten** die Freigabestufe wählen:
+
+| Stufe | Erlaubt |
+|---|---|
+| k0 | nur sehen und rechnen |
+| k1 | Kurs, Höhe und Tempo korrigieren |
+| k2 | zusätzlich Modi, Routen, Manöver, Follow |
+
+Ab Werk gelten 500 m Umkreis und 120 m Höhe. Weiter geht es mit dem [Flugtest](Flugtest.md).

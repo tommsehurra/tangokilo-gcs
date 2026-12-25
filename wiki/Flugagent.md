@@ -1,0 +1,51 @@
+# Flugagent
+
+Der Flugagent ist alles, was in tangokilo-gcs selbst mitdenkt, spricht und fliegt. Angesprochen wird er als „Hilde“.
+
+## Ohne Steuerung
+
+Auch wenn du selbst fliegst, schaut der Flugagent mit:
+
+- **Vorausschau:** Heimweg gegen den Wind, Umkehrpunkt, Reichweite des Links, Gelände, Dämmerung.
+- **Warntöne:** Die Zahl der Pulse sagt, wie dringend es ist. Ein Puls Hinweis, zwei Achtung, drei Warnung, fünf Alarm.
+  Die Melodie sagt, worum es geht.
+- **Ansagen:** spricht aus, was knapp wird.
+
+## Stimme und Verstehen laden
+
+Reiter **tangokilo-gcs** → Einrichtung → **Flugagent**:
+
+| Auswahl | Größe etwa | Wirkung |
+|---|---|---|
+| Stimme | 200 MB | Ansagen und Antworten werden gesprochen |
+| Umschreibungen verstehen | 120 MB | versteht auch anders formulierte Fragen |
+| Freie Antworten formulieren | 2,5 GB | kleines Sprachmodell, sinnvoll ab 16 GB Arbeitsspeicher |
+
+Danach tangokilo-gcs einmal beenden und neu starten. Alles läuft offline auf dem Laptop und kostet nichts.
+
+## Fragen stellen
+
+Am einfachsten über die [Handy-App](Handy-App.md): Mikrofon antippen und fragen.
+
+- „Reicht der Akku noch für zwei Kilometer?“
+- „Wie ist der Wind?“
+- „Wo ist der nächste Verkehr?“
+- „Was ist RTH?“
+- „Fass dich kurz.“ oder „Sprich lauter.“
+
+## Wann er fliegt
+
+Nur wenn die [Steuerung](Steuerung-einrichten.md) eingerichtet ist, der [Flugtest](Flugtest.md) bestanden ist und dein
+Schalter unten steht. Dann fliegt er Routen, Befehle, geplante Aufgaben oder folgt dir.
+
+| Situation | Verhalten |
+|---|---|
+| Schalter zurück | du fliegst sofort selbst |
+| Schalter wieder unten | kurz kreisen, dann weiter |
+| Akku, Link, GPS oder Wind werden zum Problem | anhalten, kreisen, dich fragen |
+| alle Aufgaben fertig | Kurs und Höhe halten |
+
+## Was er nie tut
+
+Scharf schalten, am Boden einen Motor starten, landen, ohne Stabilisierung fliegen (MANUAL oder ACRO), Grenzen ändern.
+Das Sprachmodell formuliert nur Antworten. Es hat keinen Weg zu den Steuerbefehlen.
