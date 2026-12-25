@@ -39,6 +39,7 @@ Einrichtung → Twitch → **Mit Twitch verbinden**. Den angezeigten Code auf `t
 | Befehl | Antwort |
 |---|---|
 | `!help` | alle Befehle |
+| `!download` | Link zur Downloadseite des Programms (ab 0.4.5), in der Befehlstafel abschaltbar |
 | `!stats`, `!speed`, `!hoehe`, `!dist`, `!akku` | Flugdaten |
 | `!aufgabe`, `!plan`, `!wahl <n>` | Aufgaben des Flugagenten, Abstimmung |
 | `!einsteigen`, `!aussteigen` | Watchtime sammeln, Rangliste unter `/leaderboard` |
