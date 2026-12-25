@@ -16,6 +16,10 @@ flowchart LR
 
 ## Anfangen
 
+[![Tutorial ansehen, 8 Minuten](img/tutorial.jpg)](https://github.com/tommsehurra/tangokilo-gcs#tutorial)
+
+Am schnellsten geht es mit dem **[Tutorial](https://github.com/tommsehurra/tangokilo-gcs#tutorial)**: 8 Minuten, jedes Kapitel einzeln anspringbar.
+
 1. [Installation](Installation.md)
 2. [Einrichtung](Einrichtung.md)
 3. [Die Flugtag-Seite](Flugtag-Seite.md)

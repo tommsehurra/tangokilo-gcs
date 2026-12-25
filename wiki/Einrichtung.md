@@ -4,6 +4,8 @@ Die Einrichtung erscheint beim ersten Start. Später findest du sie auf der Flug
 Links stehen alle Schritte nach Gruppen, das Quadrat davor zeigt, was fertig ist. Die **Übersicht** fasst den Stand
 zusammen. Jeder Schritt lässt sich überspringen und wiederholen.
 
+Lieber zusehen? Das [Tutorial](https://github.com/tommsehurra/tangokilo-gcs#tutorial) zeigt Installation und Einrichtung in den ersten zwei Minuten.
+
 Benutzt du schon ein tangokilo aus einem Ordner, übernimm zuerst die Daten:
 [Aus tangokilo übernehmen](Aus-tangokilo-uebernehmen.md).
 

@@ -11,6 +11,13 @@ Planung, Überwachung, Stream-Overlay und auf Wunsch ein Flugagent, der unter de
 > **Beta.** Vor allem die Steuerung ist noch nicht an vielen Flugzeugen erprobt. Lies [Sicherheit](wiki/Sicherheit.md),
 > bevor du sie einschaltest. Ohne Steuerung zeigt und rechnet das Programm nur.
 
+## Tutorial
+
+[![Tutorial ansehen, 8 Minuten](wiki/img/tutorial.jpg)](https://tangokilo.de/#tutorial)
+
+**[▶ tangokilo-gcs erklärt](https://tangokilo.de/#tutorial)**: installieren, einrichten, Cockpit, Flugagent und Handy-App in 8 Minuten. Deutsch
+gesprochen, Untertitel auf Deutsch und Englisch, jedes Kapitel einzeln anspringbar. Stimme: elevenlabs.io
+
 ![Die Flugtag-Seite im Programmfenster](wiki/img/flugtag.png)
 
 ## Was es kann
