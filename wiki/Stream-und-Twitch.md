@@ -56,7 +56,7 @@ Glätten, Schärfen und Kammstreifen unterbrechen das Bild beim Umschalten für 
 wirkt sofort.
 
 **Koordinaten abdecken** ist ab Werk an: Stehen Breite und Länge im OSD, liegt in OBS ein Balken in der Farbe des Bildes darüber.
-Cockpit und Handy zeigen sie weiter. Die Stelle findet das Programm selbst. Solange es sie noch sucht, ist das Bild in OBS unscharf,
+Cockpit und Handy zeigen sie weiter. Die Stelle findet das Programm selbst. Ohne OSD bleibt das Bild scharf. Taucht eines auf, ist es für ein paar Sekunden unscharf,
 damit nie etwas zu lesen ist. Gibst du den Empfänger direkt an OBS, gibt es keinen Balken.
 
 **Im Cockpit** liegt das Bild unten in der rechten Leiste. Ein Klick ins Bild tauscht es mit der Karte.
