@@ -55,7 +55,7 @@ Den Kanal zum Scharfschalten nie anfassen.
 
 ## 4. Einschalten
 
-Unter **Steuerung einschalten** die Freigabestufe wählen:
+Unter **Steuerung** die Freigabestufe wählen:
 
 | Was darf der Flugagent? | Stufe |
 |---|---|
@@ -63,4 +63,19 @@ Unter **Steuerung einschalten** die Freigabestufe wählen:
 | Kurs, Höhe und Tempo korrigieren | k1 |
 | auch Routen, Modi, Manöver und Follow | k2 |
 
-Ab Werk gelten 500 m Umkreis und 120 m Höhe. Weiter geht es mit dem [Flugtest](Flugtest.md).
+Ab Werk gelten 500 m Umkreis und 120 m Höhe. Zum Abschalten der Grenzen gehören beide Schalter. Oben auf der Seite steht
+immer, was gerade gilt, **Ausschalten** nimmt dem Flugagenten die Steuerung wieder. Änderungen gelten nach dem nächsten
+Programmstart.
+
+Vor dem ersten Flug einmal [kalibrieren](#5-kalibrieren), dann geht es mit dem [Flugtest](Flugtest.md).
+
+## 5. Kalibrieren
+
+Schickt das Programm 1500 µs, muss INAV auch 1500 sehen. Im Cockpit unter **System → Kalibrieren** erst **1000**, dann
+**2000** drücken und die Werte im INAV Configurator (Receiver) ablesen. Im **Rechner** daneben eintragen, **Rechnen**,
+**Übernehmen**, tk-pilot neu starten und mit **1500** nachprüfen.
+
+## TKSoar und Linkverlust
+
+Reißt die Funkverbindung ab, während SOARING mit Motor-Stopp an ist, schaltet INAV nach dem Quellcode von 8.0.1 möglicherweise
+unscharf, statt heimzufliegen. Am Flugzeug ist das noch nicht geprüft. Benutze TKSoar deshalb nur bei sicherem Link.

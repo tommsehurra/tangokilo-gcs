@@ -17,6 +17,10 @@ nicht macht, was es soll.
 Stürzt ein Teil ab oder hängt er, startet der Watchdog ihn neu. Nach zwei Versuchen meldet er sich bei dir. Ist das
 Flugzeug scharf, fasst er Relay und Cockpit nur an, wenn sie wirklich tot sind.
 
+Am Boden holt er außerdem beschädigte Programmdateien aus der Installation zurück, startet Teile nach, die beim Start nicht
+hochkamen, und findet die Funke, wenn sie an einem anderen USB-Anschluss steckt. Fällt der Watchdog selbst aus, startet ihn
+das Programmfenster neu.
+
 ## Meldungen
 
 Unter jeder Meldung steht die Ursache und was hilft. Gelbe Warnungen lassen sich ausblenden, Alarme nicht. Welche

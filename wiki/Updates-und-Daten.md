@@ -8,6 +8,9 @@ Flugagent fliegt, ist das gesperrt.
 
 Jedes Update ist signiert. Passt die Signatur nicht, wird es verworfen.
 
+Läuft eine neue Version bei dir schlechter, installiert **Einstellungen → Update → Zurück zu …** die vorige wieder. Einstellungen
+und Daten bleiben. Weiter zurück als 0.4.5 geht es nicht.
+
 Was sich geändert hat, steht bei jedem [Release](https://github.com/tommsehurra/tangokilo-gcs/releases) in der Datei
 `CHANGELOG.md`: für tangokilo-gcs und für jedes Programm, das darin steckt.
 

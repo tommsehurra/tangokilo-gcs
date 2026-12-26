@@ -48,7 +48,7 @@ Einrichtung → Twitch → **Mit Twitch verbinden**. Den angezeigten Code auf `t
 | `!download` | Link zur Downloadseite des Programms, in der Befehlstafel abschaltbar |
 | `!stats`, `!speed`, `!hoehe`, `!dist`, `!akku` | Flugdaten |
 | `!aufgabe`, `!plan`, `!wahl <n>` | Aufgaben des Flugagenten, Abstimmung |
-| `!einsteigen`, `!aussteigen` | Watchtime sammeln, Rangliste unter `/leaderboard` |
+| `!einsteigen`, `!aussteigen` | Watchtime sammeln, nur wenn der Stream live ist. Rangliste unter `/leaderboard` |
 | `!song`, `!request <Link>` | Spotify |
 | `!cam links/rechts/hoch/runter` | Kamera, nur wenn du es erlaubst |
 
