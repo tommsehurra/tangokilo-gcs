@@ -6,7 +6,7 @@ Bevor der Flugagent fliegt, prüft der Flugtest am echten Flugzeug, ob jede Achs
 
 ## Bodenabnahme
 
-Propeller ab, unscharf. Im Cockpit unter Flugtest Ruderrichtungen, Modi, Übergabe und Failsafe einzeln bestätigen. Dieser
+Propeller ab, unscharf. Im Cockpit unter Flugtest oder am Handy unter **Mehr → Flugtest** Ruderrichtungen, Modi, Übergabe und Failsafe einzeln bestätigen. Dieser
 Teil lässt sich nicht überspringen.
 
 ## Flugstufen

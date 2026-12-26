@@ -26,6 +26,9 @@ das Programmfenster neu.
 Unter jeder Meldung steht die Ursache und was hilft. Gelbe Warnungen lassen sich ausblenden, Alarme nicht. Welche
 Meldungen aufs Handy gehen, stellst du unter **Einstellungen → Meldungen ans Handy** ein.
 
+Kennst du die Ursache selbst, trag sie bei der Meldung ein. Der Watchdog prüft sie und fasst Meldungen mit derselben Ursache
+zusammen, zum Beispiel „ESP32 nicht verbunden“ und „COM7 lässt sich nicht öffnen“. **Trennen** löst eine falsche Verbindung.
+
 ## Trainer-Signal
 
 Der ESP32 schaltet seinen Ausgang ab, wenn das Programm länger als eine Sekunde nichts schickt, etwa weil der Laptop

@@ -9,8 +9,8 @@ fliegen willst. Eine Bewertung gibt es absichtlich nicht: Ob es passt, entscheid
 
 ## Aufgaben
 
-Aufgaben sind kleine Messprogramme, zum Beispiel Stromverbrauch über dem Tempo, Gleitflug, Drehrate oder Wind aus dem
-Kreisflug. Sie werden für einen Flugtag eingereiht. Mit eingerichteter [Steuerung](Steuerung-einrichten.md) fliegt der
+38 Aufgaben stehen bereit. Es sind kleine Messprogramme, zum Beispiel Stromverbrauch über dem Tempo, langer Gleitflug,
+Drehrate, Steigen je Gasstufe, Wind in verschiedenen Höhen oder Empfang je Richtung. Sie werden für einen Flugtag eingereiht. Mit eingerichteter [Steuerung](Steuerung-einrichten.md) fliegt der
 [Flugagent](Flugagent.md) sie ab.
 
 ## Checklisten

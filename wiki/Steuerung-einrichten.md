@@ -74,8 +74,3 @@ Vor dem ersten Flug einmal [kalibrieren](#5-kalibrieren), dann geht es mit dem [
 Schickt das Programm 1500 µs, muss INAV auch 1500 sehen. Im Cockpit unter **System → Kalibrieren** erst **1000**, dann
 **2000** drücken und die Werte im INAV Configurator (Receiver) ablesen. Im **Rechner** daneben eintragen, **Rechnen**,
 **Übernehmen**, tk-pilot neu starten und mit **1500** nachprüfen.
-
-## TKSoar und Linkverlust
-
-Reißt die Funkverbindung ab, während SOARING mit Motor-Stopp an ist, schaltet INAV nach dem Quellcode von 8.0.1 möglicherweise
-unscharf, statt heimzufliegen. Am Flugzeug ist das noch nicht geprüft. Benutze TKSoar deshalb nur bei sicherem Link.

@@ -35,12 +35,13 @@ Schritt eintragen.
 
 | Reiter | Inhalt |
 |---|---|
-| Fliegen | Flugdaten, Modi, Manöver, Follow, **ABBRUCH** |
-| Flugagent | fragen und Antworten hören, Warntöne |
-| Route | Wegpunkte setzen und durchrechnen lassen |
+| Fliegen | Nach Hause, Kreisen, Geradeaus, **ABBRUCH**, darunter Ziel, Figuren, Manöver, Follow, Thermik, Kamera |
+| Flugagent | reden und Antworten hören, Stimme, Warntöne |
 | Finden | letzter bekannter Ort, Entfernung, Richtungspfeil |
-| Twitch | Stream-Einstellungen, Umfragen, Musik |
-| Status | Watchdog, NOTAUS, Programme neu starten |
+| Mehr | Route, [Flugtest](Flugtest.md), Twitch, Laptop und Meldungen, NOTAUS |
+
+Oben steht immer, wer gerade fliegt, dazu Höhe, Tempo, Entfernung und Akku. Darunter erscheint nur, was Aufmerksamkeit
+braucht, zum Beispiel schwacher Empfang.
 
 **Finden** funktioniert auch ohne Verbindung zum Laptop.
 

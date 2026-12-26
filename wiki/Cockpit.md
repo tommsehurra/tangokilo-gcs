@@ -68,3 +68,19 @@ einmal, mit der frischesten Position aus allen Quellen.
 
 Platzhalter wie `{lat}` und `{lon}` ersetzt das Programm durch deine auf etwa 1 km gerundete Position. Ohne Platzhalter
 erfährt die Quelle deine Position nicht.
+
+## Freunde in der Luft
+
+Mit [FormationFlight](https://github.com/FormationFlight/FormationFlight) (bis Version 5.0) sehen sich mehrere Flugzeuge gegenseitig im
+OSD und hier auf der Karte. Dafür steckt am Laptop ein weiteres LilyGO LoRa32 v1.6 mit 433 MHz. Es hört nur zu.
+
+1. Antenne anschrauben, dann erst anstecken.
+2. **Einstellungen → ESP32 → Zweites Board**: Board suchen, Firmware aufspielen.
+3. Reiter **Verkehr**, „Freunde in der Luft“, Einrichten.
+
+Kein Kollisionsschutz: GPS ist auf einige Meter genau. Abstand hältst du mit den Augen.
+
+## Position aus dem FPV-Bild
+
+Zeigt dein OSD Breite und Länge, lernt das Programm im Flug, wo sie stehen. Reißt die Telemetrie ab, liest es sie weiter und zeigt die
+Stelle als lila Kreis. Das hilft beim Wiederfinden, gesteuert wird damit nichts. Außerdem warnt der Flugagent, wenn das Bild schlecht wird.

@@ -24,10 +24,10 @@ Der Knopf **Einstellungen** neben NOTAUS öffnet ein Menü mit Suchfeld:
 
 | Bereich | Inhalt |
 |---|---|
-| Stimme, Warntöne, Sprachmodell | wie der [Flugagent](Flugagent.md) spricht, was klingt, wann das Sprachmodell lädt |
+| Stimme, Warntöne, Reden | wie der [Flugagent](Flugagent.md) spricht, was klingt, wann das Sprachmodell lädt |
 | Verkehr | eingebaute und [eigene Quellen](Cockpit.md#eigene-quellen-für-verkehr) |
 | Meldungen ans Handy | was die [App](Handy-App.md) meldet |
-| Karte | ob die [Thermikkarte](Cockpit.md#thermikkarte) beim Start zu sehen ist |
+| Karte | Ausschnitt, Untergrund, Spur, Linien, Ringe, Verkehr und [Thermikkarte](Cockpit.md#thermikkarte) nach dem Start |
 | Flug und Grenzen, Watchdog | alle Werte von tk-pilot und Watchdog, gelten nach dem nächsten Start |
 | Einrichtung | jeder Schritt der [Einrichtung](Einrichtung.md), dazu [Werkzeuge](Werkzeuge.md) [Update](Updates-und-Daten.md) und Fehler melden |
 

@@ -55,8 +55,11 @@ Cockpit kommt sofort.
 Glätten, Schärfen und Kammstreifen unterbrechen das Bild beim Umschalten für etwa zwei Sekunden, auch im Stream. Alles andere
 wirkt sofort.
 
-**Im Cockpit** liegt das Bild unten in der rechten Leiste. Zieh am oberen Rand, um es höher oder flacher zu machen, ein
-Doppelklick darauf setzt es zurück. Ein Klick ins Bild tauscht es mit der Karte.
+**Koordinaten abdecken** ist ab Werk an: Stehen Breite und Länge im OSD, liegt in OBS ein Balken in der Farbe des Bildes darüber.
+Cockpit und Handy zeigen sie weiter. Die Stelle findet das Programm selbst. Solange es sie noch sucht, ist das Bild in OBS unscharf,
+damit nie etwas zu lesen ist. Gibst du den Empfänger direkt an OBS, gibt es keinen Balken.
+
+**Im Cockpit** liegt das Bild unten in der rechten Leiste. Ein Klick ins Bild tauscht es mit der Karte.
 
 | Anzeige | Bedeutung |
 |---|---|
@@ -97,7 +100,7 @@ Einrichtung → Twitch → **Mit Twitch verbinden**. Den angezeigten Code auf `t
 | `!stats`, `!speed`, `!hoehe`, `!dist`, `!akku` | Flugdaten |
 | `!aufgabe`, `!plan`, `!wahl <n>` | Aufgaben des Flugagenten, Abstimmung |
 | `!einsteigen`, `!aussteigen` | Watchtime sammeln, nur wenn der Stream live ist. Rangliste unter `/leaderboard` |
-| `!song`, `!request <Link>` | Spotify |
+| `!song`, `!request Lied, Künstler` | Spotify: aktueller Titel, Wunsch. Ohne Künstler das passendste Lied, ein Spotify-Link geht auch |
 | `!cam links/rechts/hoch/runter` | Kamera, nur wenn du es erlaubst. Geht es gerade nicht, nennt der Chat den Grund |
 
 Umfragen und Vorhersagen erlaubt Twitch erst ab dem Affiliate-Status.
