@@ -60,6 +60,10 @@ Faden, sieht Werte selbst nach und merkt sich, was du erzählst. Ohne das Modell
 1. Bei [Groq](https://console.groq.com/keys) ein Konto anlegen, kostenlos und ohne Kreditkarte. Unter 18 macht das ein Elternteil.
 2. Den Schlüssel unter **Einstellungen → Flugagent → Frei reden** eintragen.
 
+Fragen zum Programm und nach Flugwerten beantwortet er immer aus geprüften Texten und Messwerten. Frei formulierte Antworten liest ein zweites
+Sprachmodell gegen die Fakten. Hält eine nicht stand, sagt er, dass er es nicht sicher weiß. Irren kann er sich trotzdem: Was mit Sicherheit zu
+tun hat, prüfst du selbst.
+
 Positionen werden entfernt, bevor etwas rausgeht. Ohne Schlüssel geht alles andere wie gewohnt.
 „Merk dir, dass …“, „Was hast du dir gemerkt?“ und „Vergiss das mit …“ gehen immer. Die Liste steht unter **Einstellungen → Reden**.
 

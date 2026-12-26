@@ -2,7 +2,8 @@
 
 ## Updates
 
-Das Programm sucht nach dem Start und alle sechs Stunden nach einer neuen Version und meldet sie. Installiert wird erst,
+Das Programm sucht nach dem Start und jede halbe Stunde nach einer neuen Version. Gibt es eine, erscheint unten im Fenster ein
+Vorschlag mit **Jetzt aktualisieren**, **Ansehen** und **Später** (dann fragt es morgen wieder). Installiert wird erst,
 wenn du es willst: **Einstellungen** → Update → **Aktualisieren**. Solange das Flugzeug scharf ist oder der
 Flugagent fliegt, ist das gesperrt.
 

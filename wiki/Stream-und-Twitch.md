@@ -2,6 +2,20 @@
 
 Beides ist optional: beim Einrichten **Streamen** wählen, später Einstellungen → **Module**.
 
+## Der Reiter Twitch
+
+Ist das Modul Twitch an, gibt es auf der Flugtag-Seite den Reiter Twitch. Dort steuerst du den Stream:
+
+| Karte | Wofür |
+|---|---|
+| Vorhersagen, Umfragen | starten und auswerten, erst ab dem Affiliate-Status |
+| Overlay & Test | Test-Einblendung senden, Overlays ansehen, Rangliste einpassen |
+| Spotify | was läuft, Song-Wünsche |
+| Intro-Video | Videos hochladen, Reihenfolge |
+| Live-Delay, Start | Bild und Daten gleich verzögern, Einblendung beim Scharfschalten |
+| Chat-Kamera | ob Zuschauer die Kamera schwenken dürfen |
+| Protokoll | was der Twitch-Agent gemacht hat |
+
 ## Overlay in OBS
 
 In OBS eine Quelle **Browser** anlegen, 1920 × 1080:

@@ -14,8 +14,10 @@ Reiter:
 | Funk | Claude-Chat (optional) und Verlauf der Anträge |
 | Flugagent | wer fliegt, Aufgabe, Heimweg, Fragen |
 | Soar | Thermiksuche, Suchgebiet, Thermik-Wetter |
-| Verkehr | ADS-B und FLARM mit Warnstufen |
+| Kamera | Kamera 1 oder 2 wählen und schwenken, solange der Flugagent fliegt. Hier erlaubst du auch dem Chat das Schwenken |
+| Verkehr | ADS-B und FLARM mit Warnstufen, Freunde in der Luft |
 | Follow | dem Handy hinterherfliegen |
+| Log | was das Cockpit gemacht und gemeldet hat |
 | Flugtest | Bodenabnahme und Flugstufen, siehe [Flugtest](Flugtest.md) |
 | System | Werkbank-Test, Kalibrierung, Akku heute, Karte vorladen |
 
