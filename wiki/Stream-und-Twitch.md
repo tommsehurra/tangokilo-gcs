@@ -60,7 +60,10 @@ Doppelklick darauf setzt es zurück. Ein Klick ins Bild tauscht es mit der Karte
 
 | Anzeige | Bedeutung |
 |---|---|
-| ist nicht angesteckt | Windows sieht den Empfänger nicht |
+| Windows sieht ihn an keinem USB-Anschluss, sucht weiter | nicht angesteckt oder kein Kontakt. Die Suche läuft, bis er da ist, das Bild kommt dann von selbst |
+| Windows erkennt ein angestecktes USB-Gerät nicht, oder meldet einen Fehler | abziehen, 5 Sekunden warten, anderer Anschluss oder anderes Kabel |
+| brach in 10 Minuten mehrmals weg | meist ein Wackelkontakt am Stecker, Kabel oder Hub |
+| ein anderes Gerät ist neu da | der Empfänger meldet sich unter anderem Namen, einmal neu auswählen |
 | kein Videosignal | Empfänger da, aber kein Bild von der Kamera |
 | ein anderes Programm benutzt den Empfänger | meist hält OBS ihn noch in der alten Quelle fest |
 

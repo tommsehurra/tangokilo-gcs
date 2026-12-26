@@ -31,6 +31,10 @@ Am einfachsten über die [Handy-App](Handy-App.md): Mikrofon antippen und fragen
 - „Wie ist der Wind?“
 - „Wo ist der nächste Verkehr?“
 - „Was ist RTH?“
+- „Sind wir startklar?“ oder „Aus welcher Richtung lande ich?“
+- „Bin ich live?“, „Kommt das Bild an?“, „Warum ist der Laptop langsam?“
+- „Was mache ich, wenn der Link abreißt?“ oder „Wie lagere ich einen LiPo?“
+- „Erinnere mich in zehn Minuten“ oder „Was sind 15 m/s in km/h?“
 - „Fass dich kurz.“ oder „Sprich lauter.“
 
 ## Wann er fliegt
@@ -49,6 +53,7 @@ Schalter unten steht. Dann fliegt er Routen, Befehle, geplante Aufgaben oder fol
 
 Scharf schalten, am Boden einen Motor starten, landen, ohne Stabilisierung fliegen (MANUAL oder ACRO), Grenzen ändern.
 Das Sprachmodell formuliert nur Antworten. Es hat keinen Weg zu den Steuerbefehlen.
+Auch auf Zuruf steuert er nichts: Auf „Flieg nach Hause“ nennt er dir den richtigen Knopf.
 
 ## Sprachmodell und Arbeitsspeicher
 
