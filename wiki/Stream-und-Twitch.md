@@ -41,6 +41,23 @@ Das Programm erkennt den Empfänger an seiner USB-Kennung, egal an welchem Ansch
 Benutzt wird nur das ausgewählte Gerät. Der Live-Delay gilt für die OBS-Quelle, das Bild im
 Cockpit kommt sofort.
 
+**Bildeinstellungen** stehen unter der Vorschau und gelten für Cockpit, OBS und Handy:
+
+| Einstellung | Wofür |
+|---|---|
+| Helligkeit, Kontrast, Farbe | flaues oder zu dunkles Bild |
+| Rand abschneiden | schwarze oder flimmernde Ränder |
+| Format | 4:3 oder 16:9, je nach Kamera. In OBS ziehst du die Quelle stattdessen auf die passende Größe |
+| Rauschen glätten, Nachschärfen | schwaches Signal, weiches Bild |
+| Kammstreifen entfernen | feine Querstreifen bei schnellen Bewegungen |
+| Spiegeln, Auf den Kopf drehen | Kamera verkehrt herum eingebaut |
+
+Glätten, Schärfen und Kammstreifen unterbrechen das Bild beim Umschalten für etwa zwei Sekunden, auch im Stream. Alles andere
+wirkt sofort.
+
+**Im Cockpit** liegt das Bild unten in der rechten Leiste. Zieh am oberen Rand, um es höher oder flacher zu machen, ein
+Doppelklick darauf setzt es zurück. Ein Klick ins Bild tauscht es mit der Karte.
+
 | Anzeige | Bedeutung |
 |---|---|
 | ist nicht angesteckt | Windows sieht den Empfänger nicht |
@@ -49,6 +66,8 @@ Cockpit kommt sofort.
 
 **Empfänger direkt an OBS geben** macht alles rückgängig. Steckt der Empfänger dann an einem anderen Anschluss, trägt das
 Programm ihn in OBS neu ein.
+
+Am Handy siehst du das Bild in der [Handy-App](Handy-App.md).
 
 **Schutz:** Solange OBS läuft, ist das Programmfenster in Streams, Aufnahmen und Screenshots unsichtbar. Das braucht Windows 10
 ab Version 2004, ältere zeigen eine schwarze Fläche. Abschalten geht auf derselben Seite.

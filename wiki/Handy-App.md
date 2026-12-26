@@ -43,3 +43,24 @@ Schritt eintragen.
 | Status | Watchdog, NOTAUS, Programme neu starten |
 
 **Finden** funktioniert auch ohne Verbindung zum Laptop.
+
+## FPV-Bild
+
+Läuft das [FPV-Bild](Stream-und-Twitch.md) am Laptop, erscheint über der Karte ein Knopf mit Kamera. Das Bild kommt ohne
+Live-Delay.
+
+| Ansicht | |
+|---|---|
+| klein | ziehen verschiebt, zwei Finger ändern die Größe |
+| obere Hälfte | Bild oben, Karte darunter |
+| Vollbild | quer, Zurück führt zur kleinen Ansicht |
+
+Antippen zeigt die Knöpfe dafür. Verlässt du die App, bleibt das Bild als Bild-in-Bild über den anderen Apps.
+
+Laptop und Handy müssen im selben Netz sein, zum Beispiel am Hotspot des Handys oder im selben WLAN. Das Bild geht direkt vom
+Laptop zum Handy, verschlüsselt und ohne Umweg übers Internet. Am Hotspot verbraucht es deshalb kein Datenvolumen.
+
+| Anzeige | Bedeutung |
+|---|---|
+| Kein direkter Weg zum Laptop | beide sind nicht im selben Netz. Manche Gast-WLANs trennen die Geräte voneinander, dann den Hotspot nehmen |
+| Das FPV-Bild läuft am Laptop nicht | dort unter **Einstellungen → FPV-Bild** einrichten |
