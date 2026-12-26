@@ -27,6 +27,32 @@ Die Telemetrie-Leiste sitzt oben links in der Quelle. Anpassen über die Adresse
 
 Der Pfeil bei „Home“ zeigt vom Flugzeug aus nach Hause, oben heißt geradeaus.
 
+## FPV-Bild
+
+Das Bild des USB-Videoempfängers im Cockpit und in OBS gleichzeitig. Den Empfänger öffnet nur das Programm, OBS bekommt das
+reine Kamerabild als Quelle „tk-FPV“.
+
+1. Empfänger anstecken, **Einstellungen → FPV-Bild → Empfänger suchen**, den richtigen auswählen. Fehlt ffmpeg, dort laden.
+2. OBS schließen oder die alte Kamera-Quelle deaktivieren, tangokilo-gcs neu starten. Unter **Bild** erscheint die Vorschau.
+3. OBS starten, unter **Einstellungen → OBS** den WebSocket einschalten, dann **In OBS einrichten**. „tk-FPV“ liegt danach
+   genau dort, wo die alte Quelle war. Die alte bleibt ausgeblendet liegen.
+
+Das Programm erkennt den Empfänger an seiner USB-Kennung, egal an welchem Anschluss, und verbindet sich nach einem Ausfall neu.
+Benutzt wird nur das ausgewählte Gerät. Der Live-Delay gilt für die OBS-Quelle, das Bild im
+Cockpit kommt sofort.
+
+| Anzeige | Bedeutung |
+|---|---|
+| ist nicht angesteckt | Windows sieht den Empfänger nicht |
+| kein Videosignal | Empfänger da, aber kein Bild von der Kamera |
+| ein anderes Programm benutzt den Empfänger | meist hält OBS ihn noch in der alten Quelle fest |
+
+**Empfänger direkt an OBS geben** macht alles rückgängig. Steckt der Empfänger dann an einem anderen Anschluss, trägt das
+Programm ihn in OBS neu ein.
+
+**Schutz:** Solange OBS läuft, ist das Programmfenster in Streams, Aufnahmen und Screenshots unsichtbar. Das braucht Windows 10
+ab Version 2004, ältere zeigen eine schwarze Fläche. Abschalten geht auf derselben Seite.
+
 ## OBS auf einem anderen Rechner
 
 Einstellungen → OBS → **OBS läuft auf einem anderen Rechner** einschalten und das Programm neu starten. In OBS statt
@@ -50,6 +76,6 @@ Einrichtung → Twitch → **Mit Twitch verbinden**. Den angezeigten Code auf `t
 | `!aufgabe`, `!plan`, `!wahl <n>` | Aufgaben des Flugagenten, Abstimmung |
 | `!einsteigen`, `!aussteigen` | Watchtime sammeln, nur wenn der Stream live ist. Rangliste unter `/leaderboard` |
 | `!song`, `!request <Link>` | Spotify |
-| `!cam links/rechts/hoch/runter` | Kamera, nur wenn du es erlaubst |
+| `!cam links/rechts/hoch/runter` | Kamera, nur wenn du es erlaubst. Geht es gerade nicht, nennt der Chat den Grund |
 
 Umfragen und Vorhersagen erlaubt Twitch erst ab dem Affiliate-Status.

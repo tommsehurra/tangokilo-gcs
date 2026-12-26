@@ -6,6 +6,8 @@ Das Programm sucht nach dem Start und alle sechs Stunden nach einer neuen Versio
 wenn du es willst: **Einstellungen** → Update → **Aktualisieren**. Solange das Flugzeug scharf ist oder der
 Flugagent fliegt, ist das gesperrt.
 
+Ein Fenster zeigt dabei, wie weit das Update ist und was neu ist. Das Programm startet danach von selbst.
+
 Jedes Update ist signiert. Passt die Signatur nicht, wird es verworfen.
 
 Läuft eine neue Version bei dir schlechter, installiert **Einstellungen → Update → Zurück zu …** die vorige wieder. Einstellungen
