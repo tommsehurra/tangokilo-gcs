@@ -31,6 +31,11 @@ Neue Versionen holt sich die App danach selbst vom Laptop.
 Cloudflare-Tunnel anlegen und einen Hostnamen auf `http://localhost:8721` leiten. Adresse und Name des Tunnels im selben
 Schritt eintragen.
 
+## Karte
+
+Der Knopf mit den Ebenen rechts auf der Karte schaltet Grundkarte, Regenradar, Warnungen, Wind, Flugzonen und Lufträume, wie im
+[Cockpit](Cockpit.md#karte-und-ebenen). Ein Tipp auf die Karte zeigt dann, was an der Stelle gilt.
+
 ## Reiter
 
 | Reiter | Inhalt |

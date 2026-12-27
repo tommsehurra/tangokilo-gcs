@@ -26,10 +26,36 @@ Reiter:
 Im Reiter Route Punkte auf die Karte setzen. Das Cockpit rechnet jede Änderung sofort durch: Strecke, Zeit mit Wind,
 Energie, Akku am Ende, Kurvenradius, Zaun und Höhenband. Passt etwas nicht, steht es daneben.
 
+Sind Lufträume geladen, steht darunter auch, durch welche die Route geht, mit Unter- und Obergrenze. Ist die Höhe nicht
+eindeutig, heißt es „nicht sicher“. Das ist nur ein Hinweis, er sperrt nichts.
+
+## Karte und Ebenen
+
+Der Knopf **Karte** öffnet die Auswahl. Sie bleibt gespeichert.
+
+| Auswahl | Was sie zeigt | Ohne Internet |
+|---|---|---|
+| Satellit, Topo | Grundkarte. Topo zeigt Wege, Höhenlinien und Orte | ja, wenn vorgeladen |
+| Regenradar | Regen der letzten Stunde und Vorhersage für 2 Stunden | nein |
+| Unwetterwarnungen | Warnungen des Deutschen Wetterdienstes | nein |
+| Wind | Vorhersage als Pfeile, Höhe über Grund wählbar | letzter Stand |
+| Flugzonen | Gebiete der Plattform dipul, alle oder nur Luftfahrt | letzter Stand |
+| Lufträume | Umrisse von OpenAIP | ja, wenn geladen |
+
+- **Zeitleiste:** erscheint mit Regenradar oder Wind. Daneben steht immer, ob das Bild gemessen oder vorhergesagt ist.
+- **Was gilt hier?** oder ein Rechtsklick in die Karte zeigt Zonen, Lufträume und Warnungen an dieser Stelle.
+- **Lufträume** brauchen einen kostenlosen Schlüssel von openaip.net: **Einstellungen → Karte**, eintragen, Länder angeben, laden.
+
+> [!WARNING]
+> Zonen und Lufträume sind nicht verbindlich, und kurzfristige Sperrungen (NOTAM) fehlen. Verbindlich ist dipul.de.
+
+Der Knopf **Messen** misst Strecken und Flächen: Punkte setzen, ziehen, fertig. Du siehst Länge und Richtung je Stück, die ganze
+Strecke und die Luftlinie. Gehst du auf Punkt 1 zurück, wird daraus eine Fläche. Auf Start, Flugzeug und Wegpunkten rasten die Punkte ein.
+
 ## Karte vorladen
 
-Am Platz fehlt oft das Netz. Zu Hause den Kartenausschnitt einstellen und unter System **Sichtbares Gebiet vorladen**
-drücken.
+Am Platz fehlt oft das Netz. Zu Hause Grundkarte und Kartenausschnitt einstellen und unter System **Sichtbares Gebiet
+vorladen** drücken.
 
 ## Verkehr
 
