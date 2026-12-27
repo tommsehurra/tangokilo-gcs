@@ -71,6 +71,6 @@ Vor dem ersten Flug einmal [kalibrieren](#5-kalibrieren), dann geht es mit dem [
 
 ## 5. Kalibrieren
 
-Schickt das Programm 1500 µs, muss INAV auch 1500 sehen. Im Cockpit unter **System → Kalibrieren** erst **1000**, dann
+Schickt das Programm 1500 µs, muss INAV auch 1500 sehen. Im Cockpit unter **Technik → Werkbank** erst **1000**, dann
 **2000** drücken und die Werte im INAV Configurator (Receiver) ablesen. Im **Rechner** daneben eintragen, **Rechnen**,
 **Übernehmen**, tk-pilot neu starten und mit **1500** nachprüfen.

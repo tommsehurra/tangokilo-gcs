@@ -18,14 +18,14 @@ Planung, Überwachung, Stream-Overlay und auf Wunsch ein Flugagent, der unter de
 **[▶ tangokilo-gcs erklärt](https://tangokilo.de/#tutorial)**: installieren, einrichten, Cockpit, Flugagent und Handy-App in 8 Minuten. Deutsch
 gesprochen, Untertitel auf Deutsch und Englisch, jedes Kapitel einzeln anspringbar. Stimme: elevenlabs.io
 
-![Die Flugtag-Seite im Programmfenster](wiki/img/flugtag.png)
+![Das Cockpit im Simulator, Höhenprofil einer Route](wiki/img/flugtag.png)
 
 ## Was es kann
 
 | Bereich | Kurz gesagt | Mehr |
 |---|---|---|
-| **Cockpit** | Karte, Flugdaten, Routen mit Zeit- und Akku-Rechnung, Verkehr (ADS-B, FLARM) | [Cockpit](wiki/Cockpit.md) |
-| **Planung** | Flugtage, Aufgaben, Wetter für den Flugtag, Berichte | [Planung](wiki/Planung.md) |
+| **Cockpit** | Karte, Flugdaten, Routen mit Zeit, Akku und Höhenprofil, Wetter und Lufträume, Verkehr (ADS-B, FLARM) | [Cockpit](wiki/Cockpit.md) |
+| **Planung** | Wetter für 7 Tage, Aufgaben, Ergebnisse | [Planung](wiki/Planung.md) |
 | **Flugagent** | Vorausschau, Warntöne und Ansagen, fliegt Routen, folgt dem Handy, antwortet auf Fragen | [Flugagent](wiki/Flugagent.md) |
 | **Watchdog** | überwacht alle Programmteile, startet sie neu, NOTAUS | [Watchdog](wiki/Watchdog.md) |
 | **Handy-App** | Karte, Meldungen, Steuern, Flugzeug wiederfinden (Android) | [Handy-App](wiki/Handy-App.md) |

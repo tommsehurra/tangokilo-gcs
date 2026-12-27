@@ -30,7 +30,7 @@ Konsole.
 | Schalter unten, keine Übernahme | Flugtest nicht bestanden | Reiter Flugtest zeigt, was fehlt |
 | Freigaben plötzlich weg | Werte oder Belegung geändert | [Flugtest](Flugtest.md) wiederholen |
 | Schalterstellung unbekannt | `tkping.lua` fehlt | über die Einrichtung kopieren |
-| ESP32 gibt nichts aus | neu gestartet | Cockpit → System → Ausgabe neu verriegeln |
+| ESP32 gibt nichts aus | neu gestartet | Cockpit → Technik → Werkbank → Ausgabe neu verriegeln |
 
 ## Flugagent
 
