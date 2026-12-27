@@ -7,6 +7,7 @@ Der Flugagent ist alles, was in tangokilo-gcs selbst mitdenkt, spricht und flieg
 Auch wenn du selbst fliegst, schaut der Flugagent mit:
 
 - **Vorausschau:** Heimweg gegen den Wind, Umkehrpunkt, Reichweite des Links, Gelände, Dämmerung.
+- **Beste Höhe für den Heimweg:** aus Höhenwind, Strecke und Gelände. Er sagt sie an, stellt aber nichts um.
 - **Warntöne:** Die Zahl der Pulse sagt, wie dringend es ist. Ein Puls Hinweis, zwei Achtung, drei Warnung, fünf Alarm.
   Die Melodie sagt, worum es geht.
 - **Ansagen:** spricht aus, was knapp wird.

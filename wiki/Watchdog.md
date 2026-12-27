@@ -46,4 +46,5 @@ Der ESP32 schaltet seinen Ausgang ab, wenn das Programm länger als eine Sekunde
 ## Absturzalarm
 
 Reißt die Telemetrie im Flug ab und kommt nicht wieder, geht ein Alarm an die gekoppelten Handys. Die App öffnet dann
-den Finder.
+den Finder. Sieht das [Radar](Cockpit.md#radar-statt-telemetrie) das Flugzeug noch, meldet er „fliegt weiter“ und erst danach, wenn auch das
+Radar nichts mehr hört.

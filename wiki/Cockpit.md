@@ -82,6 +82,19 @@ OSD und hier auf der Karte. Dafür steckt am Laptop ein weiteres LilyGO LoRa32 v
 
 Kein Kollisionsschutz: GPS ist auf einige Meter genau. Abstand hältst du mit den Augen.
 
+### Radar statt Telemetrie
+
+Fällt die Telemetrie aus, zeigt das Funkboard im Flugzeug weiter, wo es ist: hellblau auf der Karte, mit Höhe, Tempo und Entfernung, im
+Cockpit und in der App. Das passiert von selbst, sobald 6 Sekunden nichts mehr kommt. Akku, Modus und Lage kennt das Board nicht, sie
+bleiben grau auf dem letzten Stand. Kommt die Telemetrie zurück, gilt sie sofort wieder. Gesteuert wird damit nichts.
+
+- Im Reiter **Verkehr** steht unter „Radar statt Telemetrie“, ob der Ersatz bereit ist und wie weit er neben der Telemetrie liegt.
+- **Radar-Test** im Reiter **Flugagent**: Im Flug tut das Cockpit eine Minute lang so, als wäre die Telemetrie weg, und zeigt dein
+  Flugzeug nur mit dem Radar. In Wirklichkeit läuft sie weiter, auch für Steuerung und Warnungen. Danach steht da, wie genau das Radar
+  war. Der Test bricht ab, wenn das Radar nichts mehr hört, tk-pilot fliegt oder eine Warnung ansteht.
+- Reißt die Telemetrie im Flug ab, meldet die App „fliegt weiter“ statt Absturz. Hört auch das Radar nichts mehr oder bewegt sich das
+  Flugzeug nicht mehr, kommt die zweite Meldung mit der letzten Position.
+
 ## Position aus dem FPV-Bild
 
 Zeigt dein OSD Breite und Länge, lernt das Programm im Flug, wo sie stehen. Reißt die Telemetrie ab, liest es sie weiter und zeigt die
