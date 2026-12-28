@@ -21,6 +21,14 @@ Dann sieht das Programm nichts mehr und kann nicht steuern. Nach Hause fliegt da
 wenn Failsafe auf RTH steht. Teste das am Boden: Propeller ab, Funke aus, INAV muss Failsafe und RTH melden. INAV kennt
 dabei kein Gelände. Stelle die RTH-Höhe so ein, dass sie über allen Hindernissen liegt.
 
+Fällt nur die Telemetrie aus, während der Flugagent steuert, kreist das Flugzeug nach 6 Sekunden an Ort und Stelle. Kommen wieder
+Werte, geht es weiter. Bleiben sie eine Minute weg, fliegt es heim.
+
+## Wenn der Akku knapp wird
+
+Reicht er nur noch für den Heimweg, fliegt der Flugagent ohne Nachfrage heim, wenn er gerade steuert. Gibst du danach einen anderen
+Befehl, gilt der. Ob das Flugzeug zu Hause kreist oder landet, bestimmt INAV mit `nav_rth_allow_landing`.
+
 ## Vor der Thermiksuche: SOARING-Test
 
 Im Quellcode von INAV 8.0.1 gibt es einen Ablauf, bei dem ein Linkverlust während SOARING mit Motor-Stopp zum

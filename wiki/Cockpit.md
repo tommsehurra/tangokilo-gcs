@@ -97,6 +97,18 @@ Das Flugzeug fliegt dem Handy hinterher, mit einstellbarem Abstand. Ist es schne
 Die Höhe richtet sich nach dem Gelände. Die nächsten Schritte stehen unter **Fliegen → Follow**, jeder lässt sich abbrechen. Abgebrochen
 heißt immer: kreisen.
 
+### Einem Freund folgen
+
+Statt dem Handy kann es einem Freund mit Funkboard folgen: bei „Wem“ den Namen wählen, in der App genauso, oder „Folge meinem
+Freund“ sagen. Dein eigenes Board muss erkannt sein und zur Telemetrie passen.
+
+- Die Höhe ist hier der Versatz zum Freund, mindestens 25 m darüber oder darunter.
+- Kommt ein Flugzeug mit Board zu nah, weicht deins aus. Ohne Signal kreist es, wo es gerade ist.
+
+> [!WARNING]
+> Kein Kollisionsschutz. Positionen sind auf einige Meter genau und kommen verspätet an. Sprecht es vorher ab, haltet beide Flugzeuge
+> in Sicht und fangt mit viel Abstand und Höhenversatz an.
+
 ## Thermiksuche
 
 TKSoar steigt mit Motor, gleitet ohne Motor durch das Suchgebiet und kreist, wenn es Aufwind findet. Dafür muss INAV

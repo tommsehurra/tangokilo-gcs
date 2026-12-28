@@ -17,7 +17,8 @@ Einrichtung **Freigeben** drücken. Die Adresse trägt das Programm selbst ein. 
 **3. Koppeln.** Flugtag-Seite → Watchdog → **Handy koppeln**. Den QR-Code mit dem Handy scannen. Benachrichtigungen und
 Standort erlauben, Akku-Optimierung für die App ausschalten.
 
-Neue Versionen holt sich die App danach selbst vom Laptop.
+Neue Versionen holt sich die App danach selbst vom Laptop. Ist auf einem Samsung „Automatische Sperre“ an, blockiert sie das: Sie
+lässt nur Updates aus dem Play Store und dem Galaxy Store zu.
 
 ### Freigeben klappt nicht
 
@@ -37,6 +38,8 @@ Der Knopf mit den Ebenen rechts auf der Karte schaltet Grundkarte, Regenradar, W
 [Cockpit](Cockpit.md#karte-und-ebenen). Ein Tipp auf die Karte zeigt dann, was an der Stelle gilt.
 
 ## Reiter
+
+Das Fenster unten ziehst du hoch und runter, es rastet zu, halb oder ganz oben ein.
 
 | Reiter | Inhalt |
 |---|---|

@@ -21,6 +21,20 @@ Teil lässt sich nicht überspringen.
 | S1 | Achsen, erst kleine, dann mittlere Ausschläge |
 | S2 | Modi CRUISE, LOITER, RTH |
 | S3 | Kurs und Höhe |
+| S4 | Einmessen |
+
+**Einmessen (S4):** Das Programm fliegt rund zwei Minuten Kurven und Höhenwechsel und misst, wie stark sich dein Flugzeug auf
+seine Befehle hin neigt. Weicht das ab, gleicht es das aus und fliegt eine Probe. Geht die schief, gelten die alten Werte. In INAV
+ändert sich nichts. Dafür muss die Telemetrie schnell genug sein: bei ELRS 1:2, mit 1:8 fällt S4 durch.
+
+**Dauer-Einmessen:** eingeschaltet unter **Flugtest → Bericht**, misst das Programm in jedem Flug weiter und passt den Wert in
+kleinen Schritten an. **Gelerntes vergessen** stellt den Wert aus dem Flugtest wieder her.
+
+## Erstflug-Log
+
+Den ersten Flug, bei dem der Flugagent steuert, schreibt das Programm von allein mit. Nach der Landung liegt unter
+**Flugtest → Bericht** eine Textdatei mit Auswertung, **Log speichern** legt sie ab. Orte stehen nur in Metern vom Start drin.
+Hat er weniger als eine Minute gesteuert, wird auch der nächste Flug aufgezeichnet.
 
 ## Wann neu testen
 

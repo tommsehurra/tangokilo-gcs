@@ -79,7 +79,7 @@ Schalter unten steht. Dann fliegt er Routen, Befehle, geplante Aufgaben oder fol
 |---|---|
 | Schalter zurück | du fliegst sofort selbst |
 | Schalter wieder unten | kurz kreisen, dann weiter |
-| Akku, Link, GPS oder Wind werden zum Problem | anhalten, kreisen, dich fragen |
+| Akku, Link, GPS oder Wind werden zum Problem | anhalten, kreisen, dich fragen; bei knappem Akku von allein heim |
 | alle Aufgaben fertig | Kurs und Höhe halten |
 
 ## Was er nie tut
