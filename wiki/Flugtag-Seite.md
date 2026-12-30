@@ -47,4 +47,4 @@ Cockpit und NOTAUS laufen weiter, während das Menü offen ist.
 1. Laptop, Funke und, falls vorhanden, ESP32 anschließen. Handy-Hotspot einschalten.
 2. tangokilo-gcs öffnen und warten, bis der Watchdog in Ordnung meldet.
 3. Im Cockpit unter **Technik → Akku** die Kapazität prüfen.
-4. Flugzeug einschalten. Der Startpunkt wird beim ersten guten GPS-Empfang gesetzt.
+4. Flugzeug einschalten. Der Startpunkt ist die Stelle, an der du zum ersten Mal scharf schaltest.

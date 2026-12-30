@@ -24,6 +24,20 @@ dabei kein Gelände. Stelle die RTH-Höhe so ein, dass sie über allen Hindernis
 Fällt nur die Telemetrie aus, während der Flugagent steuert, kreist das Flugzeug nach 6 Sekunden an Ort und Stelle. Kommen wieder
 Werte, geht es weiter. Bleiben sie eine Minute weg, fliegt es heim.
 
+Geht im Flug das USB-Kabel zum ESP32 ab, sagt das Programm es an und du fliegst mit der Funke. Nach dem Einstecken bleibt der Ausgang zu,
+bis du **Ausgabe neu verriegeln** drückst oder gelandet und unscharf bist.
+
+## Nach einer Aufgabe
+
+Ist eine Aufgabe zu Ende, fliegt das Flugzeug 20 Sekunden geradeaus und kreist dann. Legst du den Schalter ohne Aufgabe um, hält es Kurs und
+Höhe, bis du etwas anderes sagst. Nach **ABBRUCH** oder einem quittierten NOTAUS beginnt der Flugagent erst wieder, wenn du den Schalter
+neu umlegst.
+
+## Gelände im Funkstrahl
+
+Ragt auf dem Weg ein Hügel in die Funkstrecke zwischen Startplatz und Flugzeug, steigt es vorher einmal und bleibt so hoch bis zur nächsten
+Aufgabe. Dem Gelände folgt es nicht, und es kennt nur den Boden, keine Bäume und Häuser. Ausschalten: **Einstellungen → Funkzone**.
+
 ## Wenn der Akku knapp wird
 
 Reicht er nur noch für den Heimweg, fliegt der Flugagent ohne Nachfrage heim, wenn er gerade steuert. Gibst du danach einen anderen

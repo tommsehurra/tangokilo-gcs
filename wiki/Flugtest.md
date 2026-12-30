@@ -14,6 +14,11 @@ Teil lässt sich nicht überspringen.
 1. **Testflug scharf** wählen, selbst starten und über 80 m steigen.
 2. Schalter runter. Die Stufe läuft allein durch.
 3. Bei der ersten Auffälligkeit bricht sie ab, fängt ab und hält, bis du übernimmst.
+4. Für die nächste Stufe den Schalter hochlegen, auf „Bereit für Stufe …“ warten und wieder runterlegen.
+
+**Gas:** In ANGLE regelt INAV das Gas nicht, das macht das Programm. Es beginnt etwas über deinem Reisegas (`nav_fw_cruise_thr`) und gibt
+mehr, wenn das Flugzeug sinkt oder langsamer wird. Reicht auch viel Gas nicht, bricht die Stufe ab. Lies deshalb vor dem ersten
+Flugtest den `diff all` ein.
 
 | Stufe | Inhalt |
 |---|---|
@@ -25,7 +30,7 @@ Teil lässt sich nicht überspringen.
 
 **Einmessen (S4):** Das Programm fliegt rund zwei Minuten Kurven und Höhenwechsel und misst, wie stark sich dein Flugzeug auf
 seine Befehle hin neigt. Weicht das ab, gleicht es das aus und fliegt eine Probe. Geht die schief, gelten die alten Werte. In INAV
-ändert sich nichts. Dafür muss die Telemetrie schnell genug sein: bei ELRS 1:2, mit 1:8 fällt S4 durch.
+ändert sich nichts. Kommt dein GPS spät an, rechnet das Programm danach mit der gemessenen Verzögerung. Dafür muss die Telemetrie schnell genug sein: bei ELRS 1:2, mit 1:8 fällt S4 durch.
 
 **Dauer-Einmessen:** eingeschaltet unter **Flugtest → Bericht**, misst das Programm in jedem Flug weiter und passt den Wert in
 kleinen Schritten an. **Gelerntes vergessen** stellt den Wert aus dem Flugtest wieder her.

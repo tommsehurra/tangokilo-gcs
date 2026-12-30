@@ -89,7 +89,8 @@ Am Platz fehlt oft das Netz. Zu Hause Grundkarte und Kartenausschnitt einstellen
 ## Verkehr
 
 Gezeigt werden nur Luftfahrzeuge, die ihre Position senden (ADS-B oder FLARM) und die gerade empfangen werden. Ein
-leerer Himmel auf der Karte heißt nicht, dass der Himmel leer ist.
+leerer Himmel auf der Karte heißt nicht, dass der Himmel leer ist. Ohne Telemetrie zeigt das Cockpit den
+Verkehr rund um die Mitte der Karte.
 
 ## Follow
 
