@@ -10,7 +10,8 @@ Ist das Modul Twitch an, gibt es auf der Flugtag-Seite den Reiter Twitch. Dort s
 |---|---|
 | Vorhersagen, Umfragen | starten und auswerten, erst ab dem Affiliate-Status |
 | Tippspiel | Zuschauer tippen mit Kanalpunkten, wie der Flug endet, erst ab dem Affiliate-Status |
-| Szenen | fertige Szenen in OBS anlegen und umschalten |
+| Szenen | fertige Szenen in OBS anlegen und umschalten, Countdown, nächster Stream, Quiz |
+| YouTube | deine Videos für Start, Pause und Ende |
 | Hilde im Stream | Begrüßung von Followern und Raids, Erzählen bei stillem Chat |
 | Fragen an Hilde | `!hilde` im Chat, Wartezeit, freie Antworten |
 | Momente | die letzten Sekunden als Video sichern |
@@ -28,15 +29,20 @@ Ist das Modul Twitch an, gibt es auf der Flugtag-Seite den Reiter Twitch. Dort s
 
 | Szene | Inhalt |
 |---|---|
-| TK Start | Anflugbefeuerung, Countdown, Chat |
-| TK Flug | Kamerabild groß, Telemetrie, Chat frei über dem Bild |
-| TK Flug + Chat | Kamerabild in 4:3, daneben Chat, Aufgabe und Musik |
-| TK Pause | Flugzeug in der Warteschleife, Chat |
-| TK Ende | Höhenverlauf und Werte des Flugs, Chat |
+| TK Start | Countdown, Video, Quiz, Rangliste, Chat |
+| TK Flug | Kamerabild groß, Telemetrie, wer fliegt (HUMAN oder FLUGAGENT), Chat-Befehle, Chat |
+| TK Flug + Chat | Kamerabild in 4:3, daneben wer fliegt, Aufgabe, Chat-Befehle, Chat und Musik |
+| TK Pause | Video, Quiz, Rangliste, Chat |
+| TK Ende | Werte des Flugs, danach Videos, Quiz, Rangliste, nächster Stream, Chat |
 
 Ist der Schalter bei **Szenen** an, geht es beim Scharfschalten zum Flug und kurz nach der Landung zum Ende. Das passiert nur,
 wenn gerade eine dieser Szenen auf Sendung ist. Die Quellen darfst du verschieben. Fehlt etwas, drück den Knopf noch einmal, er
 ergänzt nur, was fehlt.
+
+**Quiz:** Zuschauer antworten im Chat mit 1, 2 oder 3. Richtig gibt einen Punkt, wer am schnellsten ist, bekommt zwei.
+
+**YouTube:** Link zu deinem Kanal, einer Playlist oder einzelnen Videos eintragen und speichern. Ab Werk ohne Ton. Ein Video, das nicht
+startet, wird übersprungen. Im Flug ist der Player nicht geladen. Nimm nur Videos, die dir gehören.
 
 ## Hilde im Stream
 
@@ -65,6 +71,9 @@ In OBS eine Quelle **Browser** anlegen, 1920 × 1080:
 | Einblendungen aus Twitch | `http://127.0.0.1:8750/overlay` |
 | Start-Einblendung beim Scharfschalten | `http://127.0.0.1:8750/start` |
 | Spotify | `http://127.0.0.1:8750/player` |
+| nur deine YouTube-Videos | `http://127.0.0.1:8750/youtube` |
+| Chat-Befehle im Wechsel | `http://127.0.0.1:8750/drophelp` |
+| Watchtime-Rangliste | `http://127.0.0.1:8750/leaderboard` |
 | nur der Twitch-Chat, in jeder Größe | `http://127.0.0.1:8750/chat` |
 
 Die Telemetrie-Leiste sitzt oben links in der Quelle. Anpassen über die Adresse, zum Beispiel
