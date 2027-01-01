@@ -9,12 +9,50 @@ Ist das Modul Twitch an, gibt es auf der Flugtag-Seite den Reiter Twitch. Dort s
 | Karte | Wofür |
 |---|---|
 | Vorhersagen, Umfragen | starten und auswerten, erst ab dem Affiliate-Status |
+| Tippspiel | Zuschauer tippen mit Kanalpunkten, wie der Flug endet, erst ab dem Affiliate-Status |
+| Szenen | fertige Szenen in OBS anlegen und umschalten |
+| Hilde im Stream | Begrüßung von Followern und Raids, Erzählen bei stillem Chat |
+| Fragen an Hilde | `!hilde` im Chat, Wartezeit, freie Antworten |
+| Momente | die letzten Sekunden als Video sichern |
 | Overlay & Test | Test-Einblendung senden, Overlays ansehen, Rangliste einpassen |
 | Spotify | was läuft, Song-Wünsche |
 | Intro-Video | Videos hochladen, Reihenfolge |
 | Live-Delay, Start | Bild und Daten gleich verzögern, Einblendung beim Scharfschalten |
 | Chat-Kamera | ob Zuschauer die Kamera schwenken dürfen |
 | Protokoll | was der Twitch-Agent gemacht hat |
+
+## Szenen
+
+**Szenen → In OBS anlegen** baut fünf fertige Szenen in 1920 × 1080. Dafür muss der WebSocket in OBS an sein und unter
+**Einstellungen → OBS** eingetragen. Deine eigenen Szenen bleiben, wie sie sind.
+
+| Szene | Inhalt |
+|---|---|
+| TK Start | Anflugbefeuerung, Countdown, Chat |
+| TK Flug | Kamerabild groß, Telemetrie, Chat frei über dem Bild |
+| TK Flug + Chat | Kamerabild in 4:3, daneben Chat, Aufgabe und Musik |
+| TK Pause | Flugzeug in der Warteschleife, Chat |
+| TK Ende | Höhenverlauf und Werte des Flugs, Chat |
+
+Ist der Schalter bei **Szenen** an, geht es beim Scharfschalten zum Flug und kurz nach der Landung zum Ende. Das passiert nur,
+wenn gerade eine dieser Szenen auf Sendung ist. Die Quellen darfst du verschieben. Fehlt etwas, drück den Knopf noch einmal, er
+ergänzt nur, was fehlt.
+
+## Hilde im Stream
+
+Hilde ist der Flugagent. Im Stream redet sie mit deinen Zuschauern, am Laptop hörst du davon nichts.
+
+- **Fragen:** `!hilde Wie hoch fliegst du?` Jeder darf einmal in 60 Sekunden, Streamer und Mods ohne Wartezeit. Eine Frage löst
+  nie etwas aus. Ort, Richtung, Wetter und Verkehr nennt sie nicht.
+- **Stiller Chat:** Schreibt fünf Minuten niemand, erzählt sie etwas zum Flug, mit Untertitel. Nur wenn der Stream live ist.
+- **Follower und Raids:** Follower erscheinen kurz im Bild, einen Raid begrüßt sie im Chat und mit Stimme.
+
+Erzählen und Begrüßen brauchen die Szenen. Eine Warnung hat Vorrang, dann bleibt nur der Untertitel.
+
+## Momente
+
+„Merk dir den Moment“, der Knopf **Moment sichern** oder `!moment` speichern die letzten Sekunden in den Aufnahmeordner von OBS.
+Dafür in OBS unter **Einstellungen → Ausgabe** den Wiederholungspuffer einschalten, 60 Sekunden eintragen und OBS neu starten.
 
 ## Overlay in OBS
 
@@ -27,6 +65,7 @@ In OBS eine Quelle **Browser** anlegen, 1920 × 1080:
 | Einblendungen aus Twitch | `http://127.0.0.1:8750/overlay` |
 | Start-Einblendung beim Scharfschalten | `http://127.0.0.1:8750/start` |
 | Spotify | `http://127.0.0.1:8750/player` |
+| nur der Twitch-Chat, in jeder Größe | `http://127.0.0.1:8750/chat` |
 
 Die Telemetrie-Leiste sitzt oben links in der Quelle. Anpassen über die Adresse, zum Beispiel
 `http://127.0.0.1:8600/?scale=1.5&cells=6`:
@@ -115,6 +154,8 @@ Einrichtung → Twitch → **Mit Twitch verbinden**. Den angezeigten Code auf `t
 | `!aufgabe`, `!plan`, `!wahl <n>` | Aufgaben des Flugagenten, Abstimmung |
 | `!einsteigen`, `!aussteigen` | Watchtime sammeln, nur wenn der Stream live ist. Rangliste unter `/leaderboard` |
 | `!song`, `!request Lied, Künstler` | Spotify: aktueller Titel, Wunsch. Ohne Künstler das passendste Lied, ein Spotify-Link geht auch |
+| `!hilde <Frage>` | der Flugagent antwortet |
+| `!moment` | sichert die letzten Sekunden, nur Streamer und Mods |
 | `!cam links/rechts/hoch/runter` | Kamera, nur wenn du es erlaubst. Geht es gerade nicht, nennt der Chat den Grund |
 
 Umfragen und Vorhersagen erlaubt Twitch erst ab dem Affiliate-Status.
