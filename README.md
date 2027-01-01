@@ -3,7 +3,7 @@
 # tangokilo-gcs
 
 Bodenstation für Modellflugzeuge mit INAV, ELRS und EdgeTX. Ein Windows-Programm, ein Fenster: Karte, Telemetrie,
-Planung, Überwachung, Stream-Overlay und auf Wunsch ein Flugagent, der unter deiner Aufsicht fliegt.
+Planung, Überwachung und auf Wunsch ein Flugagent, der unter deiner Aufsicht fliegt.
 
 **[⬇ Herunterladen](https://github.com/tommsehurra/tangokilo-gcs/releases)** · **[Wiki](wiki/Home.md)** ·
 [Installation](wiki/Installation.md) · [Fehlersuche](wiki/Fehlersuche.md)
@@ -29,7 +29,7 @@ gesprochen, Untertitel auf Deutsch und Englisch, jedes Kapitel einzeln anspringb
 | **Flugagent** | Vorausschau, Warntöne und Ansagen, fliegt Routen, folgt dem Handy, antwortet auf Fragen | [Flugagent](wiki/Flugagent.md) |
 | **Watchdog** | überwacht alle Programmteile, startet sie neu, NOTAUS | [Watchdog](wiki/Watchdog.md) |
 | **Handy-App** | Karte, Meldungen, Steuern, Flugzeug wiederfinden (Android) | [Handy-App](wiki/Handy-App.md) |
-| **Stream** | OBS-Overlay, Twitch-Agent mit Chat-Befehlen | [Stream und Twitch](wiki/Stream-und-Twitch.md) |
+| **FPV-Bild** | das Bild des USB-Videoempfängers im Cockpit und am Handy | [FPV-Bild](wiki/FPV-Bild.md) |
 | **Werkzeuge** | Offline-Karten für die Funke, Flugpfad-Viewer | [Werkzeuge](wiki/Werkzeuge.md) |
 
 ## Voraussetzungen

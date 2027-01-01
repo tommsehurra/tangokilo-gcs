@@ -46,7 +46,7 @@ Das Fenster unten ziehst du hoch und runter, es rastet zu, halb oder ganz oben e
 | Fliegen | Nach Hause, Kreisen, Geradeaus, **ABBRUCH**, darunter Ziel, Figuren, Manöver, Follow, Thermik, Kamera |
 | Flugagent | reden und Antworten hören, Stimme, Warntöne |
 | Finden | letzter bekannter Ort, Entfernung, Richtungspfeil |
-| Mehr | Route, [Flugtest](Flugtest.md), Twitch, Laptop und Meldungen, NOTAUS |
+| Mehr | Route, [Flugtest](Flugtest.md), Laptop und Meldungen, NOTAUS |
 
 Oben steht immer, wer gerade fliegt, dazu Höhe, Tempo, Entfernung und Akku. Darunter erscheint nur, was Aufmerksamkeit
 braucht, zum Beispiel schwacher Empfang.
@@ -55,8 +55,7 @@ braucht, zum Beispiel schwacher Empfang.
 
 ## FPV-Bild
 
-Läuft das [FPV-Bild](Stream-und-Twitch.md) am Laptop, erscheint über der Karte ein Knopf mit Kamera. Das Bild kommt ohne
-Live-Delay.
+Läuft das [FPV-Bild](FPV-Bild.md) am Laptop, erscheint über der Karte ein Knopf mit Kamera.
 
 | Ansicht | |
 |---|---|

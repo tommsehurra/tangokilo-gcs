@@ -6,7 +6,6 @@ Das Programmfenster zeigt die Flugtag-Seite. Alles liegt in Reitern:
 |---|---|
 | tk-pilot | das [Cockpit](Cockpit.md) |
 | Watchdog | Zustand aller Teile, Meldungen, [Selbstheilung](Watchdog.md) |
-| Twitch | Dashboard des [Twitch-Agenten](Stream-und-Twitch.md) |
 | Konsole | Ausgaben aller Programmteile |
 | Planung | [Flugtage und Aufgaben](Planung.md) |
 

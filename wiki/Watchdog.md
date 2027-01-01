@@ -7,7 +7,7 @@ Der Watchdog überwacht alle Programmteile und die Telemetrie.
 Oben rechts, zweimal klicken. Oder vom gekoppelten Handy.
 
 Der NOTAUS schaltet nur die Steuerung durch das Programm ab. Das Flugzeug gehört dann wieder dir: Ab diesem Moment
-gelten deine Knüppel, auch das Gas. Telemetrie, Karte und Stream laufen weiter. Erst **Notaus quittieren** gibt die Steuerung wieder frei.
+gelten deine Knüppel, auch das Gas. Telemetrie und Karte laufen weiter. Erst **Notaus quittieren** gibt die Steuerung wieder frei.
 
 Der Watchdog löst ihn auch selbst aus, wenn die Telemetrie unmögliche Werte zeigt oder das Flugzeug unter Steuerung
 nicht macht, was es soll.

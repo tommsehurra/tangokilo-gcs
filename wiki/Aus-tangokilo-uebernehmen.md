@@ -20,9 +20,9 @@ Solange das Flugzeug scharf ist, ist die Übernahme gesperrt.
 | Steuerung | INAV- und Trainer-Kanäle, Kalibrierung, Kamera, ESP32-Anschluss |
 | Flüge und Gelerntes | Flugtage, Routen, Lernwerte, Gedächtnis und Töne des Flugagenten, Rekorde |
 | Karten | Satellitenbilder, Geländehöhen, Thermikkarte |
-| Anmeldungen | Twitch, Spotify, eigene Schlüssel |
-| Handy und Website | gekoppelte Handys, Tunnel |
-| Stimmen und Sprachmodelle | Stimme, Sprachmodell, Videos |
+| Anmeldungen | eigene Schlüssel |
+| Handy | gekoppelte Handys, Tunnel |
+| Stimmen und Sprachmodelle | Stimme, Sprachmodell |
 
 Was dabei ersetzt wird, liegt vorher als Sicherung im [Datenordner](Updates-und-Daten.md).
 

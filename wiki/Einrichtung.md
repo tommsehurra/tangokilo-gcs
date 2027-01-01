@@ -17,7 +17,7 @@ Benutzt du schon ein tangokilo aus einem Ordner, übernimm zuerst die Daten:
 | Schritt | Was du brauchst |
 |---|---|
 | Willkommen | deinen Namen für Meldungen, Haftungshinweis bestätigen |
-| Was hast du vor? | Streamen, fliegen lassen, Handy: nur anschalten, was du nutzt. Später heißt der Schritt **Module** |
+| Was hast du vor? | Fliegen lassen, Handy: nur anschalten, was du nutzt. Später heißt der Schritt **Module** |
 | Funke | Funke per USB anschließen |
 | Flugzeug | Akku (Zellen, Kapazität), Reisefahrt, geschätzter Verbrauch |
 
@@ -37,7 +37,7 @@ Telemetrie, hilft ein engeres ELRS-Telemetrieverhältnis, zum Beispiel 1:8.
 | Schritt | Inhalt |
 |---|---|
 | Weitere Bodenstation | Telemetrie zusätzlich an ein anderes Programm im Netz senden |
-| OBS, Twitch, Spotify | [Stream und Twitch](Stream-und-Twitch.md) |
+| FPV-Bild | [Kamerabild im Cockpit und am Handy](FPV-Bild.md) |
 | Claude / KI | optionaler Chat im Cockpit mit eigenem Schlüssel. Alles andere arbeitet ohne |
 | Watchdog | Notaus und Absturzalarm |
 | Handy-App | [Handy-App](Handy-App.md) |

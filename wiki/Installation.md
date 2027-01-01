@@ -32,7 +32,7 @@ liefert dann ein Simulator die Daten, auch ein erfundenes zweites Flugzeug.
 - Der Watchdog meldet den Simulator als Alarm. Das ist Absicht: So fliegt niemand aus Versehen mit erfundenen Werten.
 - Der Simulator hat eigene Daten und eigene Einstellungen. Dein Logbuch bleibt sauber, und was du dort unter „Flug und
   Grenzen“ änderst, gilt nur im Simulator.
-- Stream, Twitch und Handy-App sind solange getrennt. Das OBS-Overlay zeigt erfundene Werte.
+- Die Handy-App ist solange getrennt.
 - Ist dein Flugzeug scharf oder in der Luft, startet der Simulator nicht.
 
 Der Simulator ersetzt keinen Testflug.

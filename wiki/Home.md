@@ -1,7 +1,7 @@
 # tangokilo-gcs
 
 tangokilo-gcs ist eine Bodenstation für Modellflugzeuge mit INAV. Das Programm liest die Telemetrie aus der Funke und
-gibt sie an alles weiter, was sie braucht: Cockpit, Watchdog, Stream-Overlay und Handy.
+gibt sie an alles weiter, was sie braucht: Cockpit, Watchdog und Handy.
 
 ```mermaid
 flowchart LR
@@ -9,7 +9,6 @@ flowchart LR
     T -- "USB" --> R["Relay"]
     R --> C["Cockpit und Flugagent"]
     R --> W["Watchdog"]
-    R --> O["OBS-Overlay"]
     W --> H["Handy-App"]
     C -. "nur mit Steuerung" .-> E["ESP32"] -. "Trainer-Eingang" .-> T
 ```
@@ -31,7 +30,7 @@ Am schnellsten geht es mit dem **[Tutorial](https://github.com/tommsehurra/tango
 - [Flugagent](Flugagent.md)
 - [Watchdog](Watchdog.md)
 - [Handy-App](Handy-App.md)
-- [Stream und Twitch](Stream-und-Twitch.md)
+- [FPV-Bild](FPV-Bild.md)
 - [Werkzeuge](Werkzeuge.md)
 
 ## Steuern lassen

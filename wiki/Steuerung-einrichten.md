@@ -1,6 +1,6 @@
 # Steuerung einrichten
 
-Nur nötig, wenn der Flugagent fliegen soll. Für Karte, Warnungen, Stream und Handy reicht die Telemetrie.
+Nur nötig, wenn der Flugagent fliegen soll. Für Karte, Warnungen und Handy reicht die Telemetrie.
 
 > **Propeller ab.** Alles auf dieser Seite passiert am Boden, mit unscharfem Flugzeug und zuerst an einer Kopie des
 > Modells in der Funke.

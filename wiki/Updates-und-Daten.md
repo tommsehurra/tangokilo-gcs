@@ -35,5 +35,5 @@ Das Programm schickt von sich aus keine Fehlerberichte. Nur wenn du unter **Eins
 | `%APPDATA%\tangokilo-gcs\stimmen`, `tools`, `pakete` | Nachgeladenes für den Flugagenten |
 
 Updates fassen den Datenordner nicht an. Für eine Sicherung kopierst du `%APPDATA%\tangokilo-gcs`, während das Programm
-beendet ist. Auf einem anderen Laptop meldest du dich bei Twitch und Spotify neu an: Windows verschlüsselt die
+beendet ist. Auf einem anderen Laptop trägst du deine Schlüssel neu ein: Windows verschlüsselt die
 Zugangsdaten so, dass nur dein Konto auf dem alten Laptop sie öffnen kann.
